@@ -23,1666 +23,1669 @@ Partial Class FormJakeK
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FormJakeK))
-        GroupBox1 = New GroupBox()
-        Label12 = New Label()
-        Label11 = New Label()
-        Label10 = New Label()
-        Label9 = New Label()
-        Label8 = New Label()
-        Label7 = New Label()
-        Label6 = New Label()
-        Label5 = New Label()
-        Label4 = New Label()
-        Label3 = New Label()
-        Label2 = New Label()
-        Label1 = New Label()
-        CheckBox79 = New CheckBox()
-        CheckBox80 = New CheckBox()
-        CheckBox81 = New CheckBox()
-        CheckBox82 = New CheckBox()
-        CheckBox83 = New CheckBox()
-        CheckBox84 = New CheckBox()
-        CheckBox85 = New CheckBox()
-        CheckBox86 = New CheckBox()
-        CheckBox87 = New CheckBox()
-        CheckBox88 = New CheckBox()
-        CheckBox89 = New CheckBox()
-        CheckBox90 = New CheckBox()
-        CheckBox67 = New CheckBox()
-        CheckBox68 = New CheckBox()
-        CheckBox69 = New CheckBox()
-        CheckBox70 = New CheckBox()
-        CheckBox71 = New CheckBox()
-        CheckBox72 = New CheckBox()
-        CheckBox55 = New CheckBox()
-        CheckBox56 = New CheckBox()
-        CheckBox57 = New CheckBox()
-        CheckBox58 = New CheckBox()
-        CheckBox59 = New CheckBox()
-        CheckBox60 = New CheckBox()
-        CheckBox61 = New CheckBox()
-        CheckBox62 = New CheckBox()
-        CheckBox63 = New CheckBox()
-        CheckBox64 = New CheckBox()
-        CheckBox65 = New CheckBox()
-        CheckBox66 = New CheckBox()
-        CheckBox37 = New CheckBox()
-        CheckBox38 = New CheckBox()
-        CheckBox39 = New CheckBox()
-        CheckBox40 = New CheckBox()
-        CheckBox41 = New CheckBox()
-        CheckBox42 = New CheckBox()
-        CheckBox49 = New CheckBox()
-        CheckBox50 = New CheckBox()
-        CheckBox51 = New CheckBox()
-        CheckBox52 = New CheckBox()
-        CheckBox53 = New CheckBox()
-        CheckBox54 = New CheckBox()
-        CheckBox31 = New CheckBox()
-        CheckBox32 = New CheckBox()
-        CheckBox33 = New CheckBox()
-        CheckBox34 = New CheckBox()
-        CheckBox35 = New CheckBox()
-        CheckBox36 = New CheckBox()
-        CheckBox25 = New CheckBox()
-        CheckBox26 = New CheckBox()
-        CheckBox27 = New CheckBox()
-        CheckBox28 = New CheckBox()
-        CheckBox29 = New CheckBox()
-        CheckBox30 = New CheckBox()
-        CheckBox19 = New CheckBox()
-        CheckBox20 = New CheckBox()
-        CheckBox21 = New CheckBox()
-        CheckBox22 = New CheckBox()
-        CheckBox23 = New CheckBox()
-        CheckBox24 = New CheckBox()
-        CheckBox7 = New CheckBox()
-        CheckBox6 = New CheckBox()
-        CheckBox8 = New CheckBox()
-        CheckBox5 = New CheckBox()
-        CheckBox9 = New CheckBox()
-        CheckBox4 = New CheckBox()
-        CheckBox10 = New CheckBox()
-        CheckBox11 = New CheckBox()
-        CheckBox3 = New CheckBox()
-        CheckBox12 = New CheckBox()
-        CheckBox2 = New CheckBox()
-        CheckBox1 = New CheckBox()
-        Label13 = New Label()
-        Label14 = New Label()
-        LabelTaken = New Label()
-        SeatLegend = New Panel()
-        btnShowDylan = New Button()
-        btnShowJakeR = New Button()
-        AvailableColor = New Panel()
-        SelectedColor = New Panel()
-        TakenColor = New Panel()
-        SeatLegend.SuspendLayout()
-        GroupBox1.SuspendLayout()
+        grpSeats = New GroupBox()
+        lblRow12 = New Label()
+        lblRow11 = New Label()
+        lblRow10 = New Label()
+        lblRow3 = New Label()
+        lblRow4 = New Label()
+        lblRow5 = New Label()
+        lblRow7 = New Label()
+        lblRow8 = New Label()
+        lblRow6 = New Label()
+        lblRow9 = New Label()
+        lblRow2 = New Label()
+        lblRow1 = New Label()
+        chkSeat12E = New CheckBox()
+        chkSeat12F = New CheckBox()
+        chkSeat12D = New CheckBox()
+        chkSeat12C = New CheckBox()
+        chkSeat12B = New CheckBox()
+        chkSeat12A = New CheckBox()
+        chkSeat11E = New CheckBox()
+        chkSeat11F = New CheckBox()
+        chkSeat11D = New CheckBox()
+        chkSeat11C = New CheckBox()
+        chkSeat11B = New CheckBox()
+        chkSeat11A = New CheckBox()
+        chkSeat10E = New CheckBox()
+        chkSeat10F = New CheckBox()
+        chkSeat10D = New CheckBox()
+        chkSeat10C = New CheckBox()
+        chkSeat10B = New CheckBox()
+        chkSeat10A = New CheckBox()
+        chkSeat9E = New CheckBox()
+        chkSeat9F = New CheckBox()
+        chkSeat9D = New CheckBox()
+        chkSeat9C = New CheckBox()
+        chkSeat9B = New CheckBox()
+        chkSeat9A = New CheckBox()
+        chkSeat8E = New CheckBox()
+        chkSeat8F = New CheckBox()
+        chkSeat8D = New CheckBox()
+        chkSeat8C = New CheckBox()
+        chkSeat8B = New CheckBox()
+        chkSeat8A = New CheckBox()
+        chkSeat7E = New CheckBox()
+        chkSeat7F = New CheckBox()
+        chkSeat7D = New CheckBox()
+        chkSeat7C = New CheckBox()
+        chkSeat7B = New CheckBox()
+        chkSeat7A = New CheckBox()
+        chkSeat6E = New CheckBox()
+        chkSeat6F = New CheckBox()
+        chkSeat6D = New CheckBox()
+        chkSeat6C = New CheckBox()
+        chkSeat6B = New CheckBox()
+        chkSeat6A = New CheckBox()
+        chkSeat4E = New CheckBox()
+        chkSeat4F = New CheckBox()
+        chkSeat4D = New CheckBox()
+        chkSeat4C = New CheckBox()
+        chkSeat4B = New CheckBox()
+        chkSeat4A = New CheckBox()
+        chkSeat3E = New CheckBox()
+        chkSeat3F = New CheckBox()
+        chkSeat3D = New CheckBox()
+        chkSeat3C = New CheckBox()
+        chkSeat3B = New CheckBox()
+        chkSeat3A = New CheckBox()
+        chkSeat5E = New CheckBox()
+        chkSeat5F = New CheckBox()
+        chkSeat5D = New CheckBox()
+        chkSeat5C = New CheckBox()
+        chkSeat5B = New CheckBox()
+        chkSeat5A = New CheckBox()
+        chkSeat2E = New CheckBox()
+        chkSeat1E = New CheckBox()
+        chkSeat2F = New CheckBox()
+        chkSeat1F = New CheckBox()
+        chkSeat2D = New CheckBox()
+        chkSeat1D = New CheckBox()
+        chkSeat2C = New CheckBox()
+        chkSeat2B = New CheckBox()
+        chkSeat1C = New CheckBox()
+        chkSeat2A = New CheckBox()
+        chkSeat1B = New CheckBox()
+        chkSeat1A = New CheckBox()
+        lblAvailable = New Label()
+        lblSelected = New Label()
+        lblTaken = New Label()
+        pnlSeatLegend = New Panel()
+        btnCheckout = New Button()
+        btnBack = New Button()
+        pnlAvailableColor = New Panel()
+        pnlSelectedColor = New Panel()
+        pnlTakenColor = New Panel()
+        pnlSeatLegend.SuspendLayout()
+        grpSeats.SuspendLayout()
         SuspendLayout()
         ' 
-        ' GroupBox1
-        ' 
-        GroupBox1.BackColor = SystemColors.ActiveBorder
-        GroupBox1.BackgroundImage = CType(resources.GetObject("GroupBox1.BackgroundImage"), Image)
-        GroupBox1.BackgroundImageLayout = ImageLayout.Stretch
-        GroupBox1.Controls.Add(SeatLegend)
-        GroupBox1.Controls.Add(btnShowDylan)
-        GroupBox1.Controls.Add(btnShowJakeR)
-        GroupBox1.Controls.Add(Label12)
-        GroupBox1.Controls.Add(Label11)
-        GroupBox1.Controls.Add(Label10)
-        GroupBox1.Controls.Add(Label9)
-        GroupBox1.Controls.Add(Label8)
-        GroupBox1.Controls.Add(Label7)
-        GroupBox1.Controls.Add(Label6)
-        GroupBox1.Controls.Add(Label5)
-        GroupBox1.Controls.Add(Label4)
-        GroupBox1.Controls.Add(Label3)
-        GroupBox1.Controls.Add(Label2)
-        GroupBox1.Controls.Add(Label1)
-        GroupBox1.Controls.Add(CheckBox79)
-        GroupBox1.Controls.Add(CheckBox80)
-        GroupBox1.Controls.Add(CheckBox81)
-        GroupBox1.Controls.Add(CheckBox82)
-        GroupBox1.Controls.Add(CheckBox83)
-        GroupBox1.Controls.Add(CheckBox84)
-        GroupBox1.Controls.Add(CheckBox85)
-        GroupBox1.Controls.Add(CheckBox86)
-        GroupBox1.Controls.Add(CheckBox87)
-        GroupBox1.Controls.Add(CheckBox88)
-        GroupBox1.Controls.Add(CheckBox89)
-        GroupBox1.Controls.Add(CheckBox90)
-        GroupBox1.Controls.Add(CheckBox67)
-        GroupBox1.Controls.Add(CheckBox68)
-        GroupBox1.Controls.Add(CheckBox69)
-        GroupBox1.Controls.Add(CheckBox70)
-        GroupBox1.Controls.Add(CheckBox71)
-        GroupBox1.Controls.Add(CheckBox72)
-        GroupBox1.Controls.Add(CheckBox55)
-        GroupBox1.Controls.Add(CheckBox56)
-        GroupBox1.Controls.Add(CheckBox57)
-        GroupBox1.Controls.Add(CheckBox58)
-        GroupBox1.Controls.Add(CheckBox59)
-        GroupBox1.Controls.Add(CheckBox60)
-        GroupBox1.Controls.Add(CheckBox61)
-        GroupBox1.Controls.Add(CheckBox62)
-        GroupBox1.Controls.Add(CheckBox63)
-        GroupBox1.Controls.Add(CheckBox64)
-        GroupBox1.Controls.Add(CheckBox65)
-        GroupBox1.Controls.Add(CheckBox66)
-        GroupBox1.Controls.Add(CheckBox37)
-        GroupBox1.Controls.Add(CheckBox38)
-        GroupBox1.Controls.Add(CheckBox39)
-        GroupBox1.Controls.Add(CheckBox40)
-        GroupBox1.Controls.Add(CheckBox41)
-        GroupBox1.Controls.Add(CheckBox42)
-        GroupBox1.Controls.Add(CheckBox49)
-        GroupBox1.Controls.Add(CheckBox50)
-        GroupBox1.Controls.Add(CheckBox51)
-        GroupBox1.Controls.Add(CheckBox52)
-        GroupBox1.Controls.Add(CheckBox53)
-        GroupBox1.Controls.Add(CheckBox54)
-        GroupBox1.Controls.Add(CheckBox31)
-        GroupBox1.Controls.Add(CheckBox32)
-        GroupBox1.Controls.Add(CheckBox33)
-        GroupBox1.Controls.Add(CheckBox34)
-        GroupBox1.Controls.Add(CheckBox35)
-        GroupBox1.Controls.Add(CheckBox36)
-        GroupBox1.Controls.Add(CheckBox25)
-        GroupBox1.Controls.Add(CheckBox26)
-        GroupBox1.Controls.Add(CheckBox27)
-        GroupBox1.Controls.Add(CheckBox28)
-        GroupBox1.Controls.Add(CheckBox29)
-        GroupBox1.Controls.Add(CheckBox30)
-        GroupBox1.Controls.Add(CheckBox19)
-        GroupBox1.Controls.Add(CheckBox20)
-        GroupBox1.Controls.Add(CheckBox21)
-        GroupBox1.Controls.Add(CheckBox22)
-        GroupBox1.Controls.Add(CheckBox23)
-        GroupBox1.Controls.Add(CheckBox24)
-        GroupBox1.Controls.Add(CheckBox7)
-        GroupBox1.Controls.Add(CheckBox6)
-        GroupBox1.Controls.Add(CheckBox8)
-        GroupBox1.Controls.Add(CheckBox5)
-        GroupBox1.Controls.Add(CheckBox9)
-        GroupBox1.Controls.Add(CheckBox4)
-        GroupBox1.Controls.Add(CheckBox10)
-        GroupBox1.Controls.Add(CheckBox11)
-        GroupBox1.Controls.Add(CheckBox3)
-        GroupBox1.Controls.Add(CheckBox12)
-        GroupBox1.Controls.Add(CheckBox2)
-        GroupBox1.Controls.Add(CheckBox1)
-        GroupBox1.Location = New Point(12, 12)
-        GroupBox1.Name = "GroupBox1"
-        GroupBox1.Size = New Size(692, 1037)
-        GroupBox1.TabIndex = 1
-        GroupBox1.TabStop = False
-        GroupBox1.Text = "GroupBox1"
-        ' 
-        ' Label12
-        ' 
-        Label12.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label12.Location = New Point(335, 955)
-        Label12.Name = "Label12"
-        Label12.Size = New Size(20, 34)
-        Label12.TabIndex = 101
-        Label12.Text = "12"
-        Label12.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label11
-        ' 
-        Label11.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label11.Location = New Point(335, 885)
-        Label11.Name = "Label11"
-        Label11.Size = New Size(20, 34)
-        Label11.TabIndex = 100
-        Label11.Text = "11"
-        Label11.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label10
-        ' 
-        Label10.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label10.Location = New Point(335, 820)
-        Label10.Name = "Label10"
-        Label10.Size = New Size(20, 34)
-        Label10.TabIndex = 99
-        Label10.Text = "10"
-        Label10.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label9
-        ' 
-        Label9.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label9.Location = New Point(335, 229)
-        Label9.Name = "Label9"
-        Label9.Size = New Size(20, 20)
-        Label9.TabIndex = 98
-        Label9.Text = "3"
-        Label9.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label8
-        ' 
-        Label8.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label8.Location = New Point(335, 320)
-        Label8.Name = "Label8"
-        Label8.Size = New Size(20, 20)
-        Label8.TabIndex = 97
-        Label8.Text = "4"
-        Label8.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label7
-        ' 
-        Label7.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label7.Location = New Point(335, 400)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(20, 20)
-        Label7.TabIndex = 96
-        Label7.Text = "5"
-        Label7.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label6
-        ' 
-        Label6.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label6.Location = New Point(335, 575)
-        Label6.Name = "Label6"
-        Label6.Size = New Size(20, 20)
-        Label6.TabIndex = 95
-        Label6.Text = "7"
-        Label6.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label5
-        ' 
-        Label5.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label5.Location = New Point(335, 650)
-        Label5.Name = "Label5"
-        Label5.Size = New Size(20, 20)
-        Label5.TabIndex = 94
-        Label5.Text = "8"
-        Label5.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label4
-        ' 
-        Label4.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label4.Location = New Point(335, 502)
-        Label4.Name = "Label4"
-        Label4.Size = New Size(20, 20)
-        Label4.TabIndex = 93
-        Label4.Text = "6"
-        Label4.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label3
-        ' 
-        Label3.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label3.Location = New Point(335, 725)
-        Label3.Name = "Label3"
-        Label3.Size = New Size(20, 20)
-        Label3.TabIndex = 92
-        Label3.Text = "9"
-        Label3.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label2
-        ' 
-        Label2.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label2.Location = New Point(335, 110)
-        Label2.Name = "Label2"
-        Label2.Size = New Size(20, 20)
-        Label2.TabIndex = 91
-        Label2.Text = "2"
-        Label2.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' Label1
-        ' 
-        Label1.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(335, 35)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(20, 20)
-        Label1.TabIndex = 90
-        Label1.Text = "1"
-        Label1.TextAlign = ContentAlignment.MiddleCenter
-        ' 
-        ' CheckBox79
-        ' 
-        CheckBox79.Appearance = Appearance.Button
-        CheckBox79.BackColor = Color.Gray
-        CheckBox79.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox79.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox79.FlatStyle = FlatStyle.Flat
-        CheckBox79.Location = New Point(410, 949)
-        CheckBox79.Name = "CheckBox79"
-        CheckBox79.Size = New Size(46, 46)
-        CheckBox79.TabIndex = 89
-        CheckBox79.Text = "E"
-        CheckBox79.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox79.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox80
-        ' 
-        CheckBox80.Appearance = Appearance.Button
-        CheckBox80.BackColor = Color.Gray
-        CheckBox80.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox80.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox80.FlatStyle = FlatStyle.Flat
-        CheckBox80.Location = New Point(462, 949)
-        CheckBox80.Name = "CheckBox80"
-        CheckBox80.Size = New Size(46, 46)
-        CheckBox80.TabIndex = 88
-        CheckBox80.Text = "F"
-        CheckBox80.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox80.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox81
-        ' 
-        CheckBox81.Appearance = Appearance.Button
-        CheckBox81.BackColor = Color.Gray
-        CheckBox81.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox81.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox81.FlatStyle = FlatStyle.Flat
-        CheckBox81.Location = New Point(358, 949)
-        CheckBox81.Name = "CheckBox81"
-        CheckBox81.Size = New Size(46, 46)
-        CheckBox81.TabIndex = 87
-        CheckBox81.Text = "D"
-        CheckBox81.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox81.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox82
-        ' 
-        CheckBox82.Appearance = Appearance.Button
-        CheckBox82.BackColor = Color.Gray
-        CheckBox82.FlatStyle = FlatStyle.Flat
-        CheckBox82.Location = New Point(287, 949)
-        CheckBox82.Name = "CheckBox82"
-        CheckBox82.Size = New Size(46, 46)
-        CheckBox82.TabIndex = 86
-        CheckBox82.Text = "C"
-        CheckBox82.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox82.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox83
-        ' 
-        CheckBox83.Appearance = Appearance.Button
-        CheckBox83.BackColor = Color.Gray
-        CheckBox83.FlatStyle = FlatStyle.Flat
-        CheckBox83.Location = New Point(235, 949)
-        CheckBox83.Name = "CheckBox83"
-        CheckBox83.Size = New Size(46, 46)
-        CheckBox83.TabIndex = 85
-        CheckBox83.Text = "B"
-        CheckBox83.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox83.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox84
-        ' 
-        CheckBox84.Appearance = Appearance.Button
-        CheckBox84.BackColor = Color.Gray
-        CheckBox84.FlatStyle = FlatStyle.Flat
-        CheckBox84.Location = New Point(183, 949)
-        CheckBox84.Name = "CheckBox84"
-        CheckBox84.Size = New Size(46, 46)
-        CheckBox84.TabIndex = 84
-        CheckBox84.Text = "A"
-        CheckBox84.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox84.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox85
-        ' 
-        CheckBox85.Appearance = Appearance.Button
-        CheckBox85.BackColor = Color.MediumSeaGreen
-        CheckBox85.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox85.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox85.FlatStyle = FlatStyle.Flat
-        CheckBox85.Location = New Point(410, 880)
-        CheckBox85.Name = "CheckBox85"
-        CheckBox85.Size = New Size(46, 46)
-        CheckBox85.TabIndex = 83
-        CheckBox85.Text = "E"
-        CheckBox85.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox85.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox86
-        ' 
-        CheckBox86.Appearance = Appearance.Button
-        CheckBox86.BackColor = Color.MediumSeaGreen
-        CheckBox86.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox86.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox86.FlatStyle = FlatStyle.Flat
-        CheckBox86.Location = New Point(462, 880)
-        CheckBox86.Name = "CheckBox86"
-        CheckBox86.Size = New Size(46, 46)
-        CheckBox86.TabIndex = 82
-        CheckBox86.Text = "F"
-        CheckBox86.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox86.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox87
-        ' 
-        CheckBox87.Appearance = Appearance.Button
-        CheckBox87.BackColor = Color.MediumSeaGreen
-        CheckBox87.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox87.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox87.FlatStyle = FlatStyle.Flat
-        CheckBox87.Location = New Point(358, 880)
-        CheckBox87.Name = "CheckBox87"
-        CheckBox87.Size = New Size(46, 46)
-        CheckBox87.TabIndex = 81
-        CheckBox87.Text = "D"
-        CheckBox87.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox87.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox88
-        ' 
-        CheckBox88.Appearance = Appearance.Button
-        CheckBox88.BackColor = Color.MediumSeaGreen
-        CheckBox88.FlatStyle = FlatStyle.Flat
-        CheckBox88.Location = New Point(287, 880)
-        CheckBox88.Name = "CheckBox88"
-        CheckBox88.Size = New Size(46, 46)
-        CheckBox88.TabIndex = 80
-        CheckBox88.Text = "C"
-        CheckBox88.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox88.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox89
-        ' 
-        CheckBox89.Appearance = Appearance.Button
-        CheckBox89.BackColor = Color.MediumSeaGreen
-        CheckBox89.FlatStyle = FlatStyle.Flat
-        CheckBox89.Location = New Point(235, 880)
-        CheckBox89.Name = "CheckBox89"
-        CheckBox89.Size = New Size(46, 46)
-        CheckBox89.TabIndex = 79
-        CheckBox89.Text = "B"
-        CheckBox89.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox89.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox90
-        ' 
-        CheckBox90.Appearance = Appearance.Button
-        CheckBox90.BackColor = Color.MediumSeaGreen
-        CheckBox90.FlatStyle = FlatStyle.Flat
-        CheckBox90.Location = New Point(183, 880)
-        CheckBox90.Name = "CheckBox90"
-        CheckBox90.Size = New Size(46, 46)
-        CheckBox90.TabIndex = 78
-        CheckBox90.Text = "A"
-        CheckBox90.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox90.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox67
-        ' 
-        CheckBox67.Appearance = Appearance.Button
-        CheckBox67.BackColor = Color.MediumSeaGreen
-        CheckBox67.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox67.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox67.FlatStyle = FlatStyle.Flat
-        CheckBox67.Location = New Point(410, 814)
-        CheckBox67.Name = "CheckBox67"
-        CheckBox67.Size = New Size(46, 46)
-        CheckBox67.TabIndex = 77
-        CheckBox67.Text = "E"
-        CheckBox67.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox67.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox68
-        ' 
-        CheckBox68.Appearance = Appearance.Button
-        CheckBox68.BackColor = Color.MediumSeaGreen
-        CheckBox68.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox68.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox68.FlatStyle = FlatStyle.Flat
-        CheckBox68.Location = New Point(462, 814)
-        CheckBox68.Name = "CheckBox68"
-        CheckBox68.Size = New Size(46, 46)
-        CheckBox68.TabIndex = 76
-        CheckBox68.Text = "F"
-        CheckBox68.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox68.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox69
-        ' 
-        CheckBox69.Appearance = Appearance.Button
-        CheckBox69.BackColor = Color.MediumSeaGreen
-        CheckBox69.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox69.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox69.FlatStyle = FlatStyle.Flat
-        CheckBox69.Location = New Point(358, 814)
-        CheckBox69.Name = "CheckBox69"
-        CheckBox69.Size = New Size(46, 46)
-        CheckBox69.TabIndex = 75
-        CheckBox69.Text = "D"
-        CheckBox69.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox69.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox70
-        ' 
-        CheckBox70.Appearance = Appearance.Button
-        CheckBox70.BackColor = Color.MediumSeaGreen
-        CheckBox70.FlatStyle = FlatStyle.Flat
-        CheckBox70.Location = New Point(287, 814)
-        CheckBox70.Name = "CheckBox70"
-        CheckBox70.Size = New Size(46, 46)
-        CheckBox70.TabIndex = 74
-        CheckBox70.Text = "C"
-        CheckBox70.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox70.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox71
-        ' 
-        CheckBox71.Appearance = Appearance.Button
-        CheckBox71.BackColor = Color.MediumSeaGreen
-        CheckBox71.FlatStyle = FlatStyle.Flat
-        CheckBox71.Location = New Point(235, 814)
-        CheckBox71.Name = "CheckBox71"
-        CheckBox71.Size = New Size(46, 46)
-        CheckBox71.TabIndex = 73
-        CheckBox71.Text = "B"
-        CheckBox71.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox71.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox72
-        ' 
-        CheckBox72.Appearance = Appearance.Button
-        CheckBox72.BackColor = Color.MediumSeaGreen
-        CheckBox72.FlatStyle = FlatStyle.Flat
-        CheckBox72.Location = New Point(183, 814)
-        CheckBox72.Name = "CheckBox72"
-        CheckBox72.Size = New Size(46, 46)
-        CheckBox72.TabIndex = 72
-        CheckBox72.Text = "A"
-        CheckBox72.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox72.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox55
-        ' 
-        CheckBox55.Appearance = Appearance.Button
-        CheckBox55.BackColor = Color.MediumSeaGreen
-        CheckBox55.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox55.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox55.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox55.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox55.FlatStyle = FlatStyle.Flat
-        CheckBox55.Location = New Point(410, 714)
-        CheckBox55.Name = "CheckBox55"
-        CheckBox55.Size = New Size(46, 46)
-        CheckBox55.TabIndex = 65
-        CheckBox55.Text = "E"
-        CheckBox55.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox55.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox56
-        ' 
-        CheckBox56.Appearance = Appearance.Button
-        CheckBox56.BackColor = Color.MediumSeaGreen
-        CheckBox56.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox56.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox56.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox56.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox56.FlatStyle = FlatStyle.Flat
-        CheckBox56.Location = New Point(462, 714)
-        CheckBox56.Name = "CheckBox56"
-        CheckBox56.Size = New Size(46, 46)
-        CheckBox56.TabIndex = 64
-        CheckBox56.Text = "F"
-        CheckBox56.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox56.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox57
-        ' 
-        CheckBox57.Appearance = Appearance.Button
-        CheckBox57.BackColor = Color.MediumSeaGreen
-        CheckBox57.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox57.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox57.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox57.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox57.FlatStyle = FlatStyle.Flat
-        CheckBox57.Location = New Point(358, 714)
-        CheckBox57.Name = "CheckBox57"
-        CheckBox57.Size = New Size(46, 46)
-        CheckBox57.TabIndex = 63
-        CheckBox57.Text = "D"
-        CheckBox57.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox57.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox58
-        ' 
-        CheckBox58.Appearance = Appearance.Button
-        CheckBox58.BackColor = Color.MediumSeaGreen
-        CheckBox58.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox58.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox58.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox58.FlatStyle = FlatStyle.Flat
-        CheckBox58.Location = New Point(287, 714)
-        CheckBox58.Name = "CheckBox58"
-        CheckBox58.Size = New Size(46, 46)
-        CheckBox58.TabIndex = 62
-        CheckBox58.Text = "C"
-        CheckBox58.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox58.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox59
-        ' 
-        CheckBox59.Appearance = Appearance.Button
-        CheckBox59.BackColor = Color.MediumSeaGreen
-        CheckBox59.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox59.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox59.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox59.FlatStyle = FlatStyle.Flat
-        CheckBox59.Location = New Point(235, 714)
-        CheckBox59.Name = "CheckBox59"
-        CheckBox59.Size = New Size(46, 46)
-        CheckBox59.TabIndex = 61
-        CheckBox59.Text = "B"
-        CheckBox59.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox59.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox60
-        ' 
-        CheckBox60.Appearance = Appearance.Button
-        CheckBox60.BackColor = Color.MediumSeaGreen
-        CheckBox60.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox60.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox60.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox60.FlatStyle = FlatStyle.Flat
-        CheckBox60.Location = New Point(183, 714)
-        CheckBox60.Name = "CheckBox60"
-        CheckBox60.Size = New Size(46, 46)
-        CheckBox60.TabIndex = 60
-        CheckBox60.Text = "A"
-        CheckBox60.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox60.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox61
-        ' 
-        CheckBox61.Appearance = Appearance.Button
-        CheckBox61.BackColor = Color.Gray
-        CheckBox61.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox61.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox61.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox61.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox61.FlatStyle = FlatStyle.Flat
-        CheckBox61.Location = New Point(410, 637)
-        CheckBox61.Name = "CheckBox61"
-        CheckBox61.Size = New Size(46, 46)
-        CheckBox61.TabIndex = 59
-        CheckBox61.Text = "E"
-        CheckBox61.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox61.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox62
-        ' 
-        CheckBox62.Appearance = Appearance.Button
-        CheckBox62.BackColor = Color.Gray
-        CheckBox62.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox62.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox62.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox62.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox62.FlatStyle = FlatStyle.Flat
-        CheckBox62.Location = New Point(462, 637)
-        CheckBox62.Name = "CheckBox62"
-        CheckBox62.Size = New Size(46, 46)
-        CheckBox62.TabIndex = 58
-        CheckBox62.Text = "F"
-        CheckBox62.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox62.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox63
-        ' 
-        CheckBox63.Appearance = Appearance.Button
-        CheckBox63.BackColor = Color.Gray
-        CheckBox63.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox63.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox63.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox63.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox63.FlatStyle = FlatStyle.Flat
-        CheckBox63.Location = New Point(358, 637)
-        CheckBox63.Name = "CheckBox63"
-        CheckBox63.Size = New Size(46, 46)
-        CheckBox63.TabIndex = 57
-        CheckBox63.Text = "D"
-        CheckBox63.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox63.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox64
-        ' 
-        CheckBox64.Appearance = Appearance.Button
-        CheckBox64.BackColor = Color.MediumSeaGreen
-        CheckBox64.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox64.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox64.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox64.FlatStyle = FlatStyle.Flat
-        CheckBox64.Location = New Point(287, 637)
-        CheckBox64.Name = "CheckBox64"
-        CheckBox64.Size = New Size(46, 46)
-        CheckBox64.TabIndex = 56
-        CheckBox64.Text = "C"
-        CheckBox64.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox64.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox65
-        ' 
-        CheckBox65.Appearance = Appearance.Button
-        CheckBox65.BackColor = Color.MediumSeaGreen
-        CheckBox65.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox65.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox65.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox65.FlatStyle = FlatStyle.Flat
-        CheckBox65.Location = New Point(235, 637)
-        CheckBox65.Name = "CheckBox65"
-        CheckBox65.Size = New Size(46, 46)
-        CheckBox65.TabIndex = 55
-        CheckBox65.Text = "B"
-        CheckBox65.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox65.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox66
-        ' 
-        CheckBox66.Appearance = Appearance.Button
-        CheckBox66.BackColor = Color.MediumSeaGreen
-        CheckBox66.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox66.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox66.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox66.FlatStyle = FlatStyle.Flat
-        CheckBox66.Location = New Point(183, 637)
-        CheckBox66.Name = "CheckBox66"
-        CheckBox66.Size = New Size(46, 46)
-        CheckBox66.TabIndex = 54
-        CheckBox66.Text = "A"
-        CheckBox66.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox66.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox37
-        ' 
-        CheckBox37.Appearance = Appearance.Button
-        CheckBox37.BackColor = Color.MediumSeaGreen
-        CheckBox37.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox37.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox37.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox37.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox37.FlatStyle = FlatStyle.Flat
-        CheckBox37.Location = New Point(410, 562)
-        CheckBox37.Name = "CheckBox37"
-        CheckBox37.Size = New Size(46, 46)
-        CheckBox37.TabIndex = 53
-        CheckBox37.Text = "E"
-        CheckBox37.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox37.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox38
-        ' 
-        CheckBox38.Appearance = Appearance.Button
-        CheckBox38.BackColor = Color.MediumSeaGreen
-        CheckBox38.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox38.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox38.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox38.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox38.FlatStyle = FlatStyle.Flat
-        CheckBox38.Location = New Point(462, 562)
-        CheckBox38.Name = "CheckBox38"
-        CheckBox38.Size = New Size(46, 46)
-        CheckBox38.TabIndex = 52
-        CheckBox38.Text = "F"
-        CheckBox38.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox38.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox39
-        ' 
-        CheckBox39.Appearance = Appearance.Button
-        CheckBox39.BackColor = Color.MediumSeaGreen
-        CheckBox39.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox39.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox39.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox39.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox39.FlatStyle = FlatStyle.Flat
-        CheckBox39.Location = New Point(358, 562)
-        CheckBox39.Name = "CheckBox39"
-        CheckBox39.Size = New Size(46, 46)
-        CheckBox39.TabIndex = 51
-        CheckBox39.Text = "D"
-        CheckBox39.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox39.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox40
-        ' 
-        CheckBox40.Appearance = Appearance.Button
-        CheckBox40.BackColor = Color.MediumSeaGreen
-        CheckBox40.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox40.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox40.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox40.FlatStyle = FlatStyle.Flat
-        CheckBox40.Location = New Point(287, 562)
-        CheckBox40.Name = "CheckBox40"
-        CheckBox40.Size = New Size(46, 46)
-        CheckBox40.TabIndex = 50
-        CheckBox40.Text = "C"
-        CheckBox40.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox40.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox41
-        ' 
-        CheckBox41.Appearance = Appearance.Button
-        CheckBox41.BackColor = Color.MediumSeaGreen
-        CheckBox41.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox41.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox41.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox41.FlatStyle = FlatStyle.Flat
-        CheckBox41.Location = New Point(235, 562)
-        CheckBox41.Name = "CheckBox41"
-        CheckBox41.Size = New Size(46, 46)
-        CheckBox41.TabIndex = 49
-        CheckBox41.Text = "B"
-        CheckBox41.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox41.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox42
-        ' 
-        CheckBox42.Appearance = Appearance.Button
-        CheckBox42.BackColor = Color.MediumSeaGreen
-        CheckBox42.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox42.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox42.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox42.FlatStyle = FlatStyle.Flat
-        CheckBox42.Location = New Point(183, 562)
-        CheckBox42.Name = "CheckBox42"
-        CheckBox42.Size = New Size(46, 46)
-        CheckBox42.TabIndex = 48
-        CheckBox42.Text = "A"
-        CheckBox42.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox42.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox49
-        ' 
-        CheckBox49.Appearance = Appearance.Button
-        CheckBox49.BackColor = Color.MediumSeaGreen
-        CheckBox49.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox49.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox49.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox49.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox49.FlatStyle = FlatStyle.Flat
-        CheckBox49.Location = New Point(410, 490)
-        CheckBox49.Name = "CheckBox49"
-        CheckBox49.Size = New Size(46, 46)
-        CheckBox49.TabIndex = 41
-        CheckBox49.Text = "E"
-        CheckBox49.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox49.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox50
-        ' 
-        CheckBox50.Appearance = Appearance.Button
-        CheckBox50.BackColor = Color.MediumSeaGreen
-        CheckBox50.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox50.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox50.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox50.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox50.FlatStyle = FlatStyle.Flat
-        CheckBox50.Location = New Point(462, 490)
-        CheckBox50.Name = "CheckBox50"
-        CheckBox50.Size = New Size(46, 46)
-        CheckBox50.TabIndex = 40
-        CheckBox50.Text = "F"
-        CheckBox50.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox50.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox51
-        ' 
-        CheckBox51.Appearance = Appearance.Button
-        CheckBox51.BackColor = Color.MediumSeaGreen
-        CheckBox51.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox51.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox51.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox51.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox51.FlatStyle = FlatStyle.Flat
-        CheckBox51.Location = New Point(358, 490)
-        CheckBox51.Name = "CheckBox51"
-        CheckBox51.Size = New Size(46, 46)
-        CheckBox51.TabIndex = 39
-        CheckBox51.Text = "D"
-        CheckBox51.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox51.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox52
-        ' 
-        CheckBox52.Appearance = Appearance.Button
-        CheckBox52.BackColor = Color.MediumSeaGreen
-        CheckBox52.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox52.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox52.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox52.FlatStyle = FlatStyle.Flat
-        CheckBox52.Location = New Point(287, 490)
-        CheckBox52.Name = "CheckBox52"
-        CheckBox52.Size = New Size(46, 46)
-        CheckBox52.TabIndex = 38
-        CheckBox52.Text = "C"
-        CheckBox52.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox52.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox53
-        ' 
-        CheckBox53.Appearance = Appearance.Button
-        CheckBox53.BackColor = Color.MediumSeaGreen
-        CheckBox53.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox53.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox53.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox53.FlatStyle = FlatStyle.Flat
-        CheckBox53.Location = New Point(235, 490)
-        CheckBox53.Name = "CheckBox53"
-        CheckBox53.Size = New Size(46, 46)
-        CheckBox53.TabIndex = 37
-        CheckBox53.Text = "B"
-        CheckBox53.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox53.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox54
-        ' 
-        CheckBox54.Appearance = Appearance.Button
-        CheckBox54.BackColor = Color.MediumSeaGreen
-        CheckBox54.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox54.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox54.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox54.FlatStyle = FlatStyle.Flat
-        CheckBox54.Location = New Point(183, 490)
-        CheckBox54.Name = "CheckBox54"
-        CheckBox54.Size = New Size(46, 46)
-        CheckBox54.TabIndex = 36
-        CheckBox54.Text = "A"
-        CheckBox54.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox54.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox31
-        ' 
-        CheckBox31.Appearance = Appearance.Button
-        CheckBox31.BackColor = Color.MediumSeaGreen
-        CheckBox31.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox31.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox31.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox31.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox31.FlatStyle = FlatStyle.Flat
-        CheckBox31.Location = New Point(410, 310)
-        CheckBox31.Name = "CheckBox31"
-        CheckBox31.Size = New Size(46, 46)
-        CheckBox31.TabIndex = 35
-        CheckBox31.Text = "E"
-        CheckBox31.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox31.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox32
-        ' 
-        CheckBox32.Appearance = Appearance.Button
-        CheckBox32.BackColor = Color.MediumSeaGreen
-        CheckBox32.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox32.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox32.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox32.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox32.FlatStyle = FlatStyle.Flat
-        CheckBox32.Location = New Point(462, 310)
-        CheckBox32.Name = "CheckBox32"
-        CheckBox32.Size = New Size(46, 46)
-        CheckBox32.TabIndex = 34
-        CheckBox32.Text = "F"
-        CheckBox32.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox32.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox33
-        ' 
-        CheckBox33.Appearance = Appearance.Button
-        CheckBox33.BackColor = Color.MediumSeaGreen
-        CheckBox33.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox33.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox33.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox33.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox33.FlatStyle = FlatStyle.Flat
-        CheckBox33.Location = New Point(358, 310)
-        CheckBox33.Name = "CheckBox33"
-        CheckBox33.Size = New Size(46, 46)
-        CheckBox33.TabIndex = 33
-        CheckBox33.Text = "D"
-        CheckBox33.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox33.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox34
-        ' 
-        CheckBox34.Appearance = Appearance.Button
-        CheckBox34.BackColor = Color.MediumSeaGreen
-        CheckBox34.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox34.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox34.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox34.FlatStyle = FlatStyle.Flat
-        CheckBox34.Location = New Point(287, 310)
-        CheckBox34.Name = "CheckBox34"
-        CheckBox34.Size = New Size(46, 46)
-        CheckBox34.TabIndex = 32
-        CheckBox34.Text = "C"
-        CheckBox34.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox34.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox35
-        ' 
-        CheckBox35.Appearance = Appearance.Button
-        CheckBox35.BackColor = Color.Gray
-        CheckBox35.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox35.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox35.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox35.FlatStyle = FlatStyle.Flat
-        CheckBox35.Location = New Point(235, 310)
-        CheckBox35.Name = "CheckBox35"
-        CheckBox35.Size = New Size(46, 46)
-        CheckBox35.TabIndex = 31
-        CheckBox35.Text = "B"
-        CheckBox35.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox35.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox36
-        ' 
-        CheckBox36.Appearance = Appearance.Button
-        CheckBox36.BackColor = Color.Gray
-        CheckBox36.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox36.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox36.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox36.FlatStyle = FlatStyle.Flat
-        CheckBox36.Location = New Point(183, 310)
-        CheckBox36.Name = "CheckBox36"
-        CheckBox36.Size = New Size(46, 46)
-        CheckBox36.TabIndex = 30
-        CheckBox36.Text = "A"
-        CheckBox36.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox36.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox25
-        ' 
-        CheckBox25.Appearance = Appearance.Button
-        CheckBox25.BackColor = Color.MediumSeaGreen
-        CheckBox25.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox25.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox25.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox25.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox25.FlatStyle = FlatStyle.Flat
-        CheckBox25.Location = New Point(410, 217)
-        CheckBox25.Name = "CheckBox25"
-        CheckBox25.Size = New Size(46, 46)
-        CheckBox25.TabIndex = 29
-        CheckBox25.Text = "E"
-        CheckBox25.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox25.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox26
-        ' 
-        CheckBox26.Appearance = Appearance.Button
-        CheckBox26.BackColor = Color.MediumSeaGreen
-        CheckBox26.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox26.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox26.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox26.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox26.FlatStyle = FlatStyle.Flat
-        CheckBox26.Location = New Point(462, 217)
-        CheckBox26.Name = "CheckBox26"
-        CheckBox26.Size = New Size(46, 46)
-        CheckBox26.TabIndex = 28
-        CheckBox26.Text = "F"
-        CheckBox26.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox26.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox27
-        ' 
-        CheckBox27.Appearance = Appearance.Button
-        CheckBox27.BackColor = Color.MediumSeaGreen
-        CheckBox27.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox27.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox27.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox27.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox27.FlatStyle = FlatStyle.Flat
-        CheckBox27.Location = New Point(358, 217)
-        CheckBox27.Name = "CheckBox27"
-        CheckBox27.Size = New Size(46, 46)
-        CheckBox27.TabIndex = 27
-        CheckBox27.Text = "D"
-        CheckBox27.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox27.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox28
-        ' 
-        CheckBox28.Appearance = Appearance.Button
-        CheckBox28.BackColor = Color.Gray
-        CheckBox28.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox28.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox28.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox28.FlatStyle = FlatStyle.Flat
-        CheckBox28.Location = New Point(287, 217)
-        CheckBox28.Name = "CheckBox28"
-        CheckBox28.Size = New Size(46, 46)
-        CheckBox28.TabIndex = 26
-        CheckBox28.Text = "C"
-        CheckBox28.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox28.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox29
-        ' 
-        CheckBox29.Appearance = Appearance.Button
-        CheckBox29.BackColor = Color.Gray
-        CheckBox29.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox29.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox29.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox29.FlatStyle = FlatStyle.Flat
-        CheckBox29.Location = New Point(235, 217)
-        CheckBox29.Name = "CheckBox29"
-        CheckBox29.Size = New Size(46, 46)
-        CheckBox29.TabIndex = 25
-        CheckBox29.Text = "B"
-        CheckBox29.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox29.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox30
-        ' 
-        CheckBox30.Appearance = Appearance.Button
-        CheckBox30.BackColor = Color.MediumSeaGreen
-        CheckBox30.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox30.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox30.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox30.FlatStyle = FlatStyle.Flat
-        CheckBox30.Location = New Point(183, 217)
-        CheckBox30.Name = "CheckBox30"
-        CheckBox30.Size = New Size(46, 46)
-        CheckBox30.TabIndex = 24
-        CheckBox30.Text = "A"
-        CheckBox30.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox30.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox19
-        ' 
-        CheckBox19.Appearance = Appearance.Button
-        CheckBox19.BackColor = Color.MediumSeaGreen
-        CheckBox19.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox19.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox19.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox19.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox19.FlatStyle = FlatStyle.Flat
-        CheckBox19.Location = New Point(410, 390)
-        CheckBox19.Name = "CheckBox19"
-        CheckBox19.Size = New Size(46, 46)
-        CheckBox19.TabIndex = 23
-        CheckBox19.Text = "E"
-        CheckBox19.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox19.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox20
-        ' 
-        CheckBox20.Appearance = Appearance.Button
-        CheckBox20.BackColor = Color.MediumSeaGreen
-        CheckBox20.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox20.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox20.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox20.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox20.FlatStyle = FlatStyle.Flat
-        CheckBox20.Location = New Point(462, 390)
-        CheckBox20.Name = "CheckBox20"
-        CheckBox20.Size = New Size(46, 46)
-        CheckBox20.TabIndex = 22
-        CheckBox20.Text = "F"
-        CheckBox20.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox20.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox21
-        ' 
-        CheckBox21.Appearance = Appearance.Button
-        CheckBox21.BackColor = Color.MediumSeaGreen
-        CheckBox21.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox21.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox21.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox21.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox21.FlatStyle = FlatStyle.Flat
-        CheckBox21.Location = New Point(358, 390)
-        CheckBox21.Name = "CheckBox21"
-        CheckBox21.Size = New Size(46, 46)
-        CheckBox21.TabIndex = 21
-        CheckBox21.Text = "D"
-        CheckBox21.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox21.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox22
-        ' 
-        CheckBox22.Appearance = Appearance.Button
-        CheckBox22.BackColor = Color.MediumSeaGreen
-        CheckBox22.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox22.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox22.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox22.FlatStyle = FlatStyle.Flat
-        CheckBox22.Location = New Point(287, 390)
-        CheckBox22.Name = "CheckBox22"
-        CheckBox22.Size = New Size(46, 46)
-        CheckBox22.TabIndex = 20
-        CheckBox22.Text = "C"
-        CheckBox22.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox22.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox23
-        ' 
-        CheckBox23.Appearance = Appearance.Button
-        CheckBox23.BackColor = Color.MediumSeaGreen
-        CheckBox23.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox23.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox23.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox23.FlatStyle = FlatStyle.Flat
-        CheckBox23.Location = New Point(235, 390)
-        CheckBox23.Name = "CheckBox23"
-        CheckBox23.Size = New Size(46, 46)
-        CheckBox23.TabIndex = 19
-        CheckBox23.Text = "B"
-        CheckBox23.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox23.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox24
-        ' 
-        CheckBox24.Appearance = Appearance.Button
-        CheckBox24.BackColor = Color.MediumSeaGreen
-        CheckBox24.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox24.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox24.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox24.FlatStyle = FlatStyle.Flat
-        CheckBox24.Location = New Point(183, 390)
-        CheckBox24.Name = "CheckBox24"
-        CheckBox24.Size = New Size(46, 46)
-        CheckBox24.TabIndex = 18
-        CheckBox24.Text = "A"
-        CheckBox24.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox24.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox7
-        ' 
-        CheckBox7.Appearance = Appearance.Button
-        CheckBox7.BackColor = Color.MediumSeaGreen
-        CheckBox7.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox7.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox7.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox7.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox7.FlatStyle = FlatStyle.Flat
-        CheckBox7.Location = New Point(410, 98)
-        CheckBox7.Name = "CheckBox7"
-        CheckBox7.Size = New Size(46, 46)
-        CheckBox7.TabIndex = 11
-        CheckBox7.Text = "E"
-        CheckBox7.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox7.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox6
-        ' 
-        CheckBox6.Appearance = Appearance.Button
-        CheckBox6.BackColor = Color.MediumSeaGreen
-        CheckBox6.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox6.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox6.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox6.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox6.FlatStyle = FlatStyle.Flat
-        CheckBox6.Location = New Point(410, 22)
-        CheckBox6.Name = "CheckBox6"
-        CheckBox6.RightToLeft = RightToLeft.No
-        CheckBox6.Size = New Size(46, 46)
-        CheckBox6.TabIndex = 5
-        CheckBox6.Text = "E"
-        CheckBox6.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox6.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox8
-        ' 
-        CheckBox8.Appearance = Appearance.Button
-        CheckBox8.BackColor = Color.MediumSeaGreen
-        CheckBox8.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox8.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox8.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox8.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox8.FlatStyle = FlatStyle.Flat
-        CheckBox8.Location = New Point(462, 98)
-        CheckBox8.Name = "CheckBox8"
-        CheckBox8.Size = New Size(46, 46)
-        CheckBox8.TabIndex = 10
-        CheckBox8.Text = "F"
-        CheckBox8.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox8.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox5
-        ' 
-        CheckBox5.Appearance = Appearance.Button
-        CheckBox5.BackColor = Color.MediumSeaGreen
-        CheckBox5.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox5.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox5.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox5.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox5.FlatStyle = FlatStyle.Flat
-        CheckBox5.Location = New Point(462, 22)
-        CheckBox5.Name = "CheckBox5"
-        CheckBox5.RightToLeft = RightToLeft.No
-        CheckBox5.Size = New Size(46, 46)
-        CheckBox5.TabIndex = 4
-        CheckBox5.Text = "F"
-        CheckBox5.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox5.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox9
-        ' 
-        CheckBox9.Appearance = Appearance.Button
-        CheckBox9.BackColor = Color.MediumSeaGreen
-        CheckBox9.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox9.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox9.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox9.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox9.FlatStyle = FlatStyle.Flat
-        CheckBox9.Location = New Point(358, 98)
-        CheckBox9.Name = "CheckBox9"
-        CheckBox9.Size = New Size(46, 46)
-        CheckBox9.TabIndex = 9
-        CheckBox9.Text = "D"
-        CheckBox9.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox9.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox4
-        ' 
-        CheckBox4.Appearance = Appearance.Button
-        CheckBox4.BackColor = Color.MediumSeaGreen
-        CheckBox4.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox4.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox4.FlatAppearance.MouseDownBackColor = Color.White
-        CheckBox4.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox4.FlatStyle = FlatStyle.Flat
-        CheckBox4.Location = New Point(358, 22)
-        CheckBox4.Name = "CheckBox4"
-        CheckBox4.RightToLeft = RightToLeft.No
-        CheckBox4.Size = New Size(46, 46)
-        CheckBox4.TabIndex = 3
-        CheckBox4.Text = "D"
-        CheckBox4.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox4.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox10
-        ' 
-        CheckBox10.Appearance = Appearance.Button
-        CheckBox10.BackColor = Color.MediumSeaGreen
-        CheckBox10.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox10.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox10.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox10.FlatStyle = FlatStyle.Flat
-        CheckBox10.Location = New Point(287, 98)
-        CheckBox10.Name = "CheckBox10"
-        CheckBox10.Size = New Size(46, 46)
-        CheckBox10.TabIndex = 8
-        CheckBox10.Text = "C"
-        CheckBox10.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox10.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox11
-        ' 
-        CheckBox11.Appearance = Appearance.Button
-        CheckBox11.BackColor = Color.MediumSeaGreen
-        CheckBox11.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox11.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox11.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox11.FlatStyle = FlatStyle.Flat
-        CheckBox11.Location = New Point(235, 98)
-        CheckBox11.Name = "CheckBox11"
-        CheckBox11.Size = New Size(46, 46)
-        CheckBox11.TabIndex = 7
-        CheckBox11.Text = "B"
-        CheckBox11.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox11.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox3
-        ' 
-        CheckBox3.Appearance = Appearance.Button
-        CheckBox3.BackColor = Color.MediumSeaGreen
-        CheckBox3.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox3.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox3.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox3.FlatStyle = FlatStyle.Flat
-        CheckBox3.Location = New Point(287, 22)
-        CheckBox3.Name = "CheckBox3"
-        CheckBox3.RightToLeft = RightToLeft.No
-        CheckBox3.Size = New Size(46, 46)
-        CheckBox3.TabIndex = 2
-        CheckBox3.Text = "C"
-        CheckBox3.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox3.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox12
-        ' 
-        CheckBox12.Appearance = Appearance.Button
-        CheckBox12.BackColor = Color.MediumSeaGreen
-        CheckBox12.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox12.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox12.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox12.FlatStyle = FlatStyle.Flat
-        CheckBox12.Location = New Point(183, 98)
-        CheckBox12.Name = "CheckBox12"
-        CheckBox12.Size = New Size(46, 46)
-        CheckBox12.TabIndex = 6
-        CheckBox12.Text = "A"
-        CheckBox12.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox12.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox2
-        ' 
-        CheckBox2.Appearance = Appearance.Button
-        CheckBox2.BackColor = Color.MediumSeaGreen
-        CheckBox2.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox2.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox2.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox2.FlatStyle = FlatStyle.Flat
-        CheckBox2.Location = New Point(235, 22)
-        CheckBox2.Name = "CheckBox2"
-        CheckBox2.RightToLeft = RightToLeft.No
-        CheckBox2.Size = New Size(46, 46)
-        CheckBox2.TabIndex = 1
-        CheckBox2.Text = "B"
-        CheckBox2.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox2.UseVisualStyleBackColor = False
-        ' 
-        ' CheckBox1
-        ' 
-        CheckBox1.Appearance = Appearance.Button
-        CheckBox1.BackColor = Color.MediumSeaGreen
-        CheckBox1.CheckAlign = ContentAlignment.MiddleCenter
-        CheckBox1.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
-        CheckBox1.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
-        CheckBox1.FlatStyle = FlatStyle.Flat
-        CheckBox1.Location = New Point(183, 22)
-        CheckBox1.Name = "CheckBox1"
-        CheckBox1.RightToLeft = RightToLeft.No
-        CheckBox1.Size = New Size(46, 46)
-        CheckBox1.TabIndex = 0
-        CheckBox1.Text = "A"
-        CheckBox1.TextAlign = ContentAlignment.MiddleCenter
-        CheckBox1.UseVisualStyleBackColor = False
-        ' 
-        ' Label13
-        ' 
-        Label13.AutoSize = True
-        Label13.Location = New Point(36, 12)
-        Label13.Name = "Label13"
-        Label13.Size = New Size(55, 15)
-        Label13.TabIndex = 102
-        Label13.Text = "Available"
-        ' 
-        ' Label14
-        ' 
-        Label14.AutoSize = True
-        Label14.Location = New Point(36, 42)
-        Label14.Name = "Label14"
-        Label14.Size = New Size(51, 15)
-        Label14.TabIndex = 103
-        Label14.Text = "Selected"
-        ' 
-        ' LabelTaken
-        ' 
-        LabelTaken.AutoSize = True
-        LabelTaken.Location = New Point(36, 72)
-        LabelTaken.Name = "LabelTaken"
-        LabelTaken.Size = New Size(37, 15)
-        LabelTaken.TabIndex = 104
-        LabelTaken.Text = "Taken"
-        ' 
-        ' SeatLegend
-        ' 
-        SeatLegend.BackColor = Color.White
-        SeatLegend.BorderStyle = BorderStyle.FixedSingle
-        SeatLegend.Controls.Add(Label13)
-        SeatLegend.Controls.Add(Label14)
-        SeatLegend.Controls.Add(LabelTaken)
-        SeatLegend.Controls.Add(AvailableColor)
-        SeatLegend.Controls.Add(SelectedColor)
-        SeatLegend.Controls.Add(TakenColor)
-        SeatLegend.Location = New Point(6, 22)
-        SeatLegend.Name = "SeatLegend"
-        SeatLegend.Size = New Size(140, 100)
-        SeatLegend.TabIndex = 102
-        ' 
-        ' AvailableColor
-        ' 
-        AvailableColor.BackColor = Color.MediumSeaGreen
-        AvailableColor.BorderStyle = BorderStyle.FixedSingle
-        AvailableColor.Location = New Point(10, 10)
-        AvailableColor.Name = "AvailableColor"
-        AvailableColor.Size = New Size(18, 18)
-        AvailableColor.TabIndex = 105
-        ' 
-        ' SelectedColor
-        ' 
-        SelectedColor.BackColor = Color.DeepSkyBlue
-        SelectedColor.BorderStyle = BorderStyle.FixedSingle
-        SelectedColor.Location = New Point(10, 40)
-        SelectedColor.Name = "SelectedColor"
-        SelectedColor.Size = New Size(18, 18)
-        SelectedColor.TabIndex = 106
-        ' 
-        ' TakenColor
-        ' 
-        TakenColor.BackColor = Color.Gray
-        TakenColor.BorderStyle = BorderStyle.FixedSingle
-        TakenColor.Location = New Point(10, 70)
-        TakenColor.Name = "TakenColor"
-        TakenColor.Size = New Size(18, 18)
-        TakenColor.TabIndex = 107
-        ' 
-        ' btnShowDylan
-        ' 
-        btnShowDylan.Location = New Point(6, 128)
-        btnShowDylan.Name = "btnShowDylan"
-        btnShowDylan.Size = New Size(140, 30)
-        btnShowDylan.TabIndex = 401
-        btnShowDylan.Text = "Show Dylan"
-        btnShowDylan.UseVisualStyleBackColor = True
-        ' 
-        ' btnShowJakeR
-        ' 
-        btnShowJakeR.Location = New Point(6, 164)
-        btnShowJakeR.Name = "btnShowJakeR"
-        btnShowJakeR.Size = New Size(140, 30)
-        btnShowJakeR.TabIndex = 402
-        btnShowJakeR.Text = "Show Jake R"
-        btnShowJakeR.UseVisualStyleBackColor = True
+        ' grpSeats
+        ' 
+        grpSeats.BackColor = SystemColors.ActiveBorder
+        grpSeats.BackgroundImage = CType(resources.GetObject("grpSeats.BackgroundImage"), Image)
+        grpSeats.BackgroundImageLayout = ImageLayout.Stretch
+        grpSeats.Controls.Add(pnlSeatLegend)
+        grpSeats.Controls.Add(btnCheckout)
+        grpSeats.Controls.Add(btnBack)
+        grpSeats.Controls.Add(lblRow12)
+        grpSeats.Controls.Add(lblRow11)
+        grpSeats.Controls.Add(lblRow10)
+        grpSeats.Controls.Add(lblRow3)
+        grpSeats.Controls.Add(lblRow4)
+        grpSeats.Controls.Add(lblRow5)
+        grpSeats.Controls.Add(lblRow7)
+        grpSeats.Controls.Add(lblRow8)
+        grpSeats.Controls.Add(lblRow6)
+        grpSeats.Controls.Add(lblRow9)
+        grpSeats.Controls.Add(lblRow2)
+        grpSeats.Controls.Add(lblRow1)
+        grpSeats.Controls.Add(chkSeat12E)
+        grpSeats.Controls.Add(chkSeat12F)
+        grpSeats.Controls.Add(chkSeat12D)
+        grpSeats.Controls.Add(chkSeat12C)
+        grpSeats.Controls.Add(chkSeat12B)
+        grpSeats.Controls.Add(chkSeat12A)
+        grpSeats.Controls.Add(chkSeat11E)
+        grpSeats.Controls.Add(chkSeat11F)
+        grpSeats.Controls.Add(chkSeat11D)
+        grpSeats.Controls.Add(chkSeat11C)
+        grpSeats.Controls.Add(chkSeat11B)
+        grpSeats.Controls.Add(chkSeat11A)
+        grpSeats.Controls.Add(chkSeat10E)
+        grpSeats.Controls.Add(chkSeat10F)
+        grpSeats.Controls.Add(chkSeat10D)
+        grpSeats.Controls.Add(chkSeat10C)
+        grpSeats.Controls.Add(chkSeat10B)
+        grpSeats.Controls.Add(chkSeat10A)
+        grpSeats.Controls.Add(chkSeat9E)
+        grpSeats.Controls.Add(chkSeat9F)
+        grpSeats.Controls.Add(chkSeat9D)
+        grpSeats.Controls.Add(chkSeat9C)
+        grpSeats.Controls.Add(chkSeat9B)
+        grpSeats.Controls.Add(chkSeat9A)
+        grpSeats.Controls.Add(chkSeat8E)
+        grpSeats.Controls.Add(chkSeat8F)
+        grpSeats.Controls.Add(chkSeat8D)
+        grpSeats.Controls.Add(chkSeat8C)
+        grpSeats.Controls.Add(chkSeat8B)
+        grpSeats.Controls.Add(chkSeat8A)
+        grpSeats.Controls.Add(chkSeat7E)
+        grpSeats.Controls.Add(chkSeat7F)
+        grpSeats.Controls.Add(chkSeat7D)
+        grpSeats.Controls.Add(chkSeat7C)
+        grpSeats.Controls.Add(chkSeat7B)
+        grpSeats.Controls.Add(chkSeat7A)
+        grpSeats.Controls.Add(chkSeat6E)
+        grpSeats.Controls.Add(chkSeat6F)
+        grpSeats.Controls.Add(chkSeat6D)
+        grpSeats.Controls.Add(chkSeat6C)
+        grpSeats.Controls.Add(chkSeat6B)
+        grpSeats.Controls.Add(chkSeat6A)
+        grpSeats.Controls.Add(chkSeat4E)
+        grpSeats.Controls.Add(chkSeat4F)
+        grpSeats.Controls.Add(chkSeat4D)
+        grpSeats.Controls.Add(chkSeat4C)
+        grpSeats.Controls.Add(chkSeat4B)
+        grpSeats.Controls.Add(chkSeat4A)
+        grpSeats.Controls.Add(chkSeat3E)
+        grpSeats.Controls.Add(chkSeat3F)
+        grpSeats.Controls.Add(chkSeat3D)
+        grpSeats.Controls.Add(chkSeat3C)
+        grpSeats.Controls.Add(chkSeat3B)
+        grpSeats.Controls.Add(chkSeat3A)
+        grpSeats.Controls.Add(chkSeat5E)
+        grpSeats.Controls.Add(chkSeat5F)
+        grpSeats.Controls.Add(chkSeat5D)
+        grpSeats.Controls.Add(chkSeat5C)
+        grpSeats.Controls.Add(chkSeat5B)
+        grpSeats.Controls.Add(chkSeat5A)
+        grpSeats.Controls.Add(chkSeat2E)
+        grpSeats.Controls.Add(chkSeat1E)
+        grpSeats.Controls.Add(chkSeat2F)
+        grpSeats.Controls.Add(chkSeat1F)
+        grpSeats.Controls.Add(chkSeat2D)
+        grpSeats.Controls.Add(chkSeat1D)
+        grpSeats.Controls.Add(chkSeat2C)
+        grpSeats.Controls.Add(chkSeat2B)
+        grpSeats.Controls.Add(chkSeat1C)
+        grpSeats.Controls.Add(chkSeat2A)
+        grpSeats.Controls.Add(chkSeat1B)
+        grpSeats.Controls.Add(chkSeat1A)
+        grpSeats.Location = New Point(12, 12)
+        grpSeats.Name = "grpSeats"
+        grpSeats.Size = New Size(692, 1037)
+        grpSeats.TabIndex = 1
+        grpSeats.TabStop = False
+        grpSeats.Text = "Select your seats"
+        ' 
+        ' lblRow12
+        ' 
+        lblRow12.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow12.Location = New Point(335, 955)
+        lblRow12.Name = "lblRow12"
+        lblRow12.Size = New Size(20, 34)
+        lblRow12.TabIndex = 101
+        lblRow12.Text = "12"
+        lblRow12.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow11
+        ' 
+        lblRow11.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow11.Location = New Point(335, 885)
+        lblRow11.Name = "lblRow11"
+        lblRow11.Size = New Size(20, 34)
+        lblRow11.TabIndex = 100
+        lblRow11.Text = "11"
+        lblRow11.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow10
+        ' 
+        lblRow10.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow10.Location = New Point(335, 820)
+        lblRow10.Name = "lblRow10"
+        lblRow10.Size = New Size(20, 34)
+        lblRow10.TabIndex = 99
+        lblRow10.Text = "10"
+        lblRow10.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow3
+        ' 
+        lblRow3.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow3.Location = New Point(335, 229)
+        lblRow3.Name = "lblRow3"
+        lblRow3.Size = New Size(20, 20)
+        lblRow3.TabIndex = 98
+        lblRow3.Text = "3"
+        lblRow3.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow4
+        ' 
+        lblRow4.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow4.Location = New Point(335, 320)
+        lblRow4.Name = "lblRow4"
+        lblRow4.Size = New Size(20, 20)
+        lblRow4.TabIndex = 97
+        lblRow4.Text = "4"
+        lblRow4.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow5
+        ' 
+        lblRow5.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow5.Location = New Point(335, 400)
+        lblRow5.Name = "lblRow5"
+        lblRow5.Size = New Size(20, 20)
+        lblRow5.TabIndex = 96
+        lblRow5.Text = "5"
+        lblRow5.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow7
+        ' 
+        lblRow7.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow7.Location = New Point(335, 575)
+        lblRow7.Name = "lblRow7"
+        lblRow7.Size = New Size(20, 20)
+        lblRow7.TabIndex = 95
+        lblRow7.Text = "7"
+        lblRow7.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow8
+        ' 
+        lblRow8.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow8.Location = New Point(335, 650)
+        lblRow8.Name = "lblRow8"
+        lblRow8.Size = New Size(20, 20)
+        lblRow8.TabIndex = 94
+        lblRow8.Text = "8"
+        lblRow8.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow6
+        ' 
+        lblRow6.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow6.Location = New Point(335, 502)
+        lblRow6.Name = "lblRow6"
+        lblRow6.Size = New Size(20, 20)
+        lblRow6.TabIndex = 93
+        lblRow6.Text = "6"
+        lblRow6.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow9
+        ' 
+        lblRow9.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow9.Location = New Point(335, 725)
+        lblRow9.Name = "lblRow9"
+        lblRow9.Size = New Size(20, 20)
+        lblRow9.TabIndex = 92
+        lblRow9.Text = "9"
+        lblRow9.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow2
+        ' 
+        lblRow2.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow2.Location = New Point(335, 110)
+        lblRow2.Name = "lblRow2"
+        lblRow2.Size = New Size(20, 20)
+        lblRow2.TabIndex = 91
+        lblRow2.Text = "2"
+        lblRow2.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' lblRow1
+        ' 
+        lblRow1.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblRow1.Location = New Point(335, 35)
+        lblRow1.Name = "lblRow1"
+        lblRow1.Size = New Size(20, 20)
+        lblRow1.TabIndex = 90
+        lblRow1.Text = "1"
+        lblRow1.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' chkSeat12E
+        ' 
+        chkSeat12E.Appearance = Appearance.Button
+        chkSeat12E.BackColor = Color.Gray
+        chkSeat12E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat12E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat12E.FlatStyle = FlatStyle.Flat
+        chkSeat12E.Location = New Point(410, 949)
+        chkSeat12E.Name = "chkSeat12E"
+        chkSeat12E.Size = New Size(46, 46)
+        chkSeat12E.TabIndex = 89
+        chkSeat12E.Text = "E"
+        chkSeat12E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat12F
+        ' 
+        chkSeat12F.Appearance = Appearance.Button
+        chkSeat12F.BackColor = Color.Gray
+        chkSeat12F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat12F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat12F.FlatStyle = FlatStyle.Flat
+        chkSeat12F.Location = New Point(462, 949)
+        chkSeat12F.Name = "chkSeat12F"
+        chkSeat12F.Size = New Size(46, 46)
+        chkSeat12F.TabIndex = 88
+        chkSeat12F.Text = "F"
+        chkSeat12F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat12D
+        ' 
+        chkSeat12D.Appearance = Appearance.Button
+        chkSeat12D.BackColor = Color.Gray
+        chkSeat12D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat12D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat12D.FlatStyle = FlatStyle.Flat
+        chkSeat12D.Location = New Point(358, 949)
+        chkSeat12D.Name = "chkSeat12D"
+        chkSeat12D.Size = New Size(46, 46)
+        chkSeat12D.TabIndex = 87
+        chkSeat12D.Text = "D"
+        chkSeat12D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat12C
+        ' 
+        chkSeat12C.Appearance = Appearance.Button
+        chkSeat12C.BackColor = Color.Gray
+        chkSeat12C.FlatStyle = FlatStyle.Flat
+        chkSeat12C.Location = New Point(287, 949)
+        chkSeat12C.Name = "chkSeat12C"
+        chkSeat12C.Size = New Size(46, 46)
+        chkSeat12C.TabIndex = 86
+        chkSeat12C.Text = "C"
+        chkSeat12C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat12B
+        ' 
+        chkSeat12B.Appearance = Appearance.Button
+        chkSeat12B.BackColor = Color.Gray
+        chkSeat12B.FlatStyle = FlatStyle.Flat
+        chkSeat12B.Location = New Point(235, 949)
+        chkSeat12B.Name = "chkSeat12B"
+        chkSeat12B.Size = New Size(46, 46)
+        chkSeat12B.TabIndex = 85
+        chkSeat12B.Text = "B"
+        chkSeat12B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat12A
+        ' 
+        chkSeat12A.Appearance = Appearance.Button
+        chkSeat12A.BackColor = Color.Gray
+        chkSeat12A.FlatStyle = FlatStyle.Flat
+        chkSeat12A.Location = New Point(183, 949)
+        chkSeat12A.Name = "chkSeat12A"
+        chkSeat12A.Size = New Size(46, 46)
+        chkSeat12A.TabIndex = 84
+        chkSeat12A.Text = "A"
+        chkSeat12A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat12A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11E
+        ' 
+        chkSeat11E.Appearance = Appearance.Button
+        chkSeat11E.BackColor = Color.MediumSeaGreen
+        chkSeat11E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat11E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat11E.FlatStyle = FlatStyle.Flat
+        chkSeat11E.Location = New Point(410, 880)
+        chkSeat11E.Name = "chkSeat11E"
+        chkSeat11E.Size = New Size(46, 46)
+        chkSeat11E.TabIndex = 83
+        chkSeat11E.Text = "E"
+        chkSeat11E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11F
+        ' 
+        chkSeat11F.Appearance = Appearance.Button
+        chkSeat11F.BackColor = Color.MediumSeaGreen
+        chkSeat11F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat11F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat11F.FlatStyle = FlatStyle.Flat
+        chkSeat11F.Location = New Point(462, 880)
+        chkSeat11F.Name = "chkSeat11F"
+        chkSeat11F.Size = New Size(46, 46)
+        chkSeat11F.TabIndex = 82
+        chkSeat11F.Text = "F"
+        chkSeat11F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11D
+        ' 
+        chkSeat11D.Appearance = Appearance.Button
+        chkSeat11D.BackColor = Color.MediumSeaGreen
+        chkSeat11D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat11D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat11D.FlatStyle = FlatStyle.Flat
+        chkSeat11D.Location = New Point(358, 880)
+        chkSeat11D.Name = "chkSeat11D"
+        chkSeat11D.Size = New Size(46, 46)
+        chkSeat11D.TabIndex = 81
+        chkSeat11D.Text = "D"
+        chkSeat11D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11C
+        ' 
+        chkSeat11C.Appearance = Appearance.Button
+        chkSeat11C.BackColor = Color.MediumSeaGreen
+        chkSeat11C.FlatStyle = FlatStyle.Flat
+        chkSeat11C.Location = New Point(287, 880)
+        chkSeat11C.Name = "chkSeat11C"
+        chkSeat11C.Size = New Size(46, 46)
+        chkSeat11C.TabIndex = 80
+        chkSeat11C.Text = "C"
+        chkSeat11C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11B
+        ' 
+        chkSeat11B.Appearance = Appearance.Button
+        chkSeat11B.BackColor = Color.MediumSeaGreen
+        chkSeat11B.FlatStyle = FlatStyle.Flat
+        chkSeat11B.Location = New Point(235, 880)
+        chkSeat11B.Name = "chkSeat11B"
+        chkSeat11B.Size = New Size(46, 46)
+        chkSeat11B.TabIndex = 79
+        chkSeat11B.Text = "B"
+        chkSeat11B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat11A
+        ' 
+        chkSeat11A.Appearance = Appearance.Button
+        chkSeat11A.BackColor = Color.MediumSeaGreen
+        chkSeat11A.FlatStyle = FlatStyle.Flat
+        chkSeat11A.Location = New Point(183, 880)
+        chkSeat11A.Name = "chkSeat11A"
+        chkSeat11A.Size = New Size(46, 46)
+        chkSeat11A.TabIndex = 78
+        chkSeat11A.Text = "A"
+        chkSeat11A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat11A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10E
+        ' 
+        chkSeat10E.Appearance = Appearance.Button
+        chkSeat10E.BackColor = Color.MediumSeaGreen
+        chkSeat10E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat10E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat10E.FlatStyle = FlatStyle.Flat
+        chkSeat10E.Location = New Point(410, 814)
+        chkSeat10E.Name = "chkSeat10E"
+        chkSeat10E.Size = New Size(46, 46)
+        chkSeat10E.TabIndex = 77
+        chkSeat10E.Text = "E"
+        chkSeat10E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10F
+        ' 
+        chkSeat10F.Appearance = Appearance.Button
+        chkSeat10F.BackColor = Color.MediumSeaGreen
+        chkSeat10F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat10F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat10F.FlatStyle = FlatStyle.Flat
+        chkSeat10F.Location = New Point(462, 814)
+        chkSeat10F.Name = "chkSeat10F"
+        chkSeat10F.Size = New Size(46, 46)
+        chkSeat10F.TabIndex = 76
+        chkSeat10F.Text = "F"
+        chkSeat10F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10D
+        ' 
+        chkSeat10D.Appearance = Appearance.Button
+        chkSeat10D.BackColor = Color.MediumSeaGreen
+        chkSeat10D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat10D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat10D.FlatStyle = FlatStyle.Flat
+        chkSeat10D.Location = New Point(358, 814)
+        chkSeat10D.Name = "chkSeat10D"
+        chkSeat10D.Size = New Size(46, 46)
+        chkSeat10D.TabIndex = 75
+        chkSeat10D.Text = "D"
+        chkSeat10D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10C
+        ' 
+        chkSeat10C.Appearance = Appearance.Button
+        chkSeat10C.BackColor = Color.MediumSeaGreen
+        chkSeat10C.FlatStyle = FlatStyle.Flat
+        chkSeat10C.Location = New Point(287, 814)
+        chkSeat10C.Name = "chkSeat10C"
+        chkSeat10C.Size = New Size(46, 46)
+        chkSeat10C.TabIndex = 74
+        chkSeat10C.Text = "C"
+        chkSeat10C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10B
+        ' 
+        chkSeat10B.Appearance = Appearance.Button
+        chkSeat10B.BackColor = Color.MediumSeaGreen
+        chkSeat10B.FlatStyle = FlatStyle.Flat
+        chkSeat10B.Location = New Point(235, 814)
+        chkSeat10B.Name = "chkSeat10B"
+        chkSeat10B.Size = New Size(46, 46)
+        chkSeat10B.TabIndex = 73
+        chkSeat10B.Text = "B"
+        chkSeat10B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat10A
+        ' 
+        chkSeat10A.Appearance = Appearance.Button
+        chkSeat10A.BackColor = Color.MediumSeaGreen
+        chkSeat10A.FlatStyle = FlatStyle.Flat
+        chkSeat10A.Location = New Point(183, 814)
+        chkSeat10A.Name = "chkSeat10A"
+        chkSeat10A.Size = New Size(46, 46)
+        chkSeat10A.TabIndex = 72
+        chkSeat10A.Text = "A"
+        chkSeat10A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat10A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9E
+        ' 
+        chkSeat9E.Appearance = Appearance.Button
+        chkSeat9E.BackColor = Color.MediumSeaGreen
+        chkSeat9E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat9E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9E.FlatStyle = FlatStyle.Flat
+        chkSeat9E.Location = New Point(410, 714)
+        chkSeat9E.Name = "chkSeat9E"
+        chkSeat9E.Size = New Size(46, 46)
+        chkSeat9E.TabIndex = 65
+        chkSeat9E.Text = "E"
+        chkSeat9E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9F
+        ' 
+        chkSeat9F.Appearance = Appearance.Button
+        chkSeat9F.BackColor = Color.MediumSeaGreen
+        chkSeat9F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat9F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9F.FlatStyle = FlatStyle.Flat
+        chkSeat9F.Location = New Point(462, 714)
+        chkSeat9F.Name = "chkSeat9F"
+        chkSeat9F.Size = New Size(46, 46)
+        chkSeat9F.TabIndex = 64
+        chkSeat9F.Text = "F"
+        chkSeat9F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9D
+        ' 
+        chkSeat9D.Appearance = Appearance.Button
+        chkSeat9D.BackColor = Color.MediumSeaGreen
+        chkSeat9D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat9D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9D.FlatStyle = FlatStyle.Flat
+        chkSeat9D.Location = New Point(358, 714)
+        chkSeat9D.Name = "chkSeat9D"
+        chkSeat9D.Size = New Size(46, 46)
+        chkSeat9D.TabIndex = 63
+        chkSeat9D.Text = "D"
+        chkSeat9D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9C
+        ' 
+        chkSeat9C.Appearance = Appearance.Button
+        chkSeat9C.BackColor = Color.MediumSeaGreen
+        chkSeat9C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9C.FlatStyle = FlatStyle.Flat
+        chkSeat9C.Location = New Point(287, 714)
+        chkSeat9C.Name = "chkSeat9C"
+        chkSeat9C.Size = New Size(46, 46)
+        chkSeat9C.TabIndex = 62
+        chkSeat9C.Text = "C"
+        chkSeat9C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9B
+        ' 
+        chkSeat9B.Appearance = Appearance.Button
+        chkSeat9B.BackColor = Color.MediumSeaGreen
+        chkSeat9B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9B.FlatStyle = FlatStyle.Flat
+        chkSeat9B.Location = New Point(235, 714)
+        chkSeat9B.Name = "chkSeat9B"
+        chkSeat9B.Size = New Size(46, 46)
+        chkSeat9B.TabIndex = 61
+        chkSeat9B.Text = "B"
+        chkSeat9B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat9A
+        ' 
+        chkSeat9A.Appearance = Appearance.Button
+        chkSeat9A.BackColor = Color.MediumSeaGreen
+        chkSeat9A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat9A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat9A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat9A.FlatStyle = FlatStyle.Flat
+        chkSeat9A.Location = New Point(183, 714)
+        chkSeat9A.Name = "chkSeat9A"
+        chkSeat9A.Size = New Size(46, 46)
+        chkSeat9A.TabIndex = 60
+        chkSeat9A.Text = "A"
+        chkSeat9A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat9A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8E
+        ' 
+        chkSeat8E.Appearance = Appearance.Button
+        chkSeat8E.BackColor = Color.Gray
+        chkSeat8E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat8E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8E.FlatStyle = FlatStyle.Flat
+        chkSeat8E.Location = New Point(410, 637)
+        chkSeat8E.Name = "chkSeat8E"
+        chkSeat8E.Size = New Size(46, 46)
+        chkSeat8E.TabIndex = 59
+        chkSeat8E.Text = "E"
+        chkSeat8E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8F
+        ' 
+        chkSeat8F.Appearance = Appearance.Button
+        chkSeat8F.BackColor = Color.Gray
+        chkSeat8F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat8F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8F.FlatStyle = FlatStyle.Flat
+        chkSeat8F.Location = New Point(462, 637)
+        chkSeat8F.Name = "chkSeat8F"
+        chkSeat8F.Size = New Size(46, 46)
+        chkSeat8F.TabIndex = 58
+        chkSeat8F.Text = "F"
+        chkSeat8F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8D
+        ' 
+        chkSeat8D.Appearance = Appearance.Button
+        chkSeat8D.BackColor = Color.Gray
+        chkSeat8D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat8D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8D.FlatStyle = FlatStyle.Flat
+        chkSeat8D.Location = New Point(358, 637)
+        chkSeat8D.Name = "chkSeat8D"
+        chkSeat8D.Size = New Size(46, 46)
+        chkSeat8D.TabIndex = 57
+        chkSeat8D.Text = "D"
+        chkSeat8D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8C
+        ' 
+        chkSeat8C.Appearance = Appearance.Button
+        chkSeat8C.BackColor = Color.MediumSeaGreen
+        chkSeat8C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8C.FlatStyle = FlatStyle.Flat
+        chkSeat8C.Location = New Point(287, 637)
+        chkSeat8C.Name = "chkSeat8C"
+        chkSeat8C.Size = New Size(46, 46)
+        chkSeat8C.TabIndex = 56
+        chkSeat8C.Text = "C"
+        chkSeat8C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8B
+        ' 
+        chkSeat8B.Appearance = Appearance.Button
+        chkSeat8B.BackColor = Color.MediumSeaGreen
+        chkSeat8B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8B.FlatStyle = FlatStyle.Flat
+        chkSeat8B.Location = New Point(235, 637)
+        chkSeat8B.Name = "chkSeat8B"
+        chkSeat8B.Size = New Size(46, 46)
+        chkSeat8B.TabIndex = 55
+        chkSeat8B.Text = "B"
+        chkSeat8B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat8A
+        ' 
+        chkSeat8A.Appearance = Appearance.Button
+        chkSeat8A.BackColor = Color.MediumSeaGreen
+        chkSeat8A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat8A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat8A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat8A.FlatStyle = FlatStyle.Flat
+        chkSeat8A.Location = New Point(183, 637)
+        chkSeat8A.Name = "chkSeat8A"
+        chkSeat8A.Size = New Size(46, 46)
+        chkSeat8A.TabIndex = 54
+        chkSeat8A.Text = "A"
+        chkSeat8A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat8A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7E
+        ' 
+        chkSeat7E.Appearance = Appearance.Button
+        chkSeat7E.BackColor = Color.MediumSeaGreen
+        chkSeat7E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat7E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7E.FlatStyle = FlatStyle.Flat
+        chkSeat7E.Location = New Point(410, 562)
+        chkSeat7E.Name = "chkSeat7E"
+        chkSeat7E.Size = New Size(46, 46)
+        chkSeat7E.TabIndex = 53
+        chkSeat7E.Text = "E"
+        chkSeat7E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7F
+        ' 
+        chkSeat7F.Appearance = Appearance.Button
+        chkSeat7F.BackColor = Color.MediumSeaGreen
+        chkSeat7F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat7F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7F.FlatStyle = FlatStyle.Flat
+        chkSeat7F.Location = New Point(462, 562)
+        chkSeat7F.Name = "chkSeat7F"
+        chkSeat7F.Size = New Size(46, 46)
+        chkSeat7F.TabIndex = 52
+        chkSeat7F.Text = "F"
+        chkSeat7F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7D
+        ' 
+        chkSeat7D.Appearance = Appearance.Button
+        chkSeat7D.BackColor = Color.MediumSeaGreen
+        chkSeat7D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat7D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7D.FlatStyle = FlatStyle.Flat
+        chkSeat7D.Location = New Point(358, 562)
+        chkSeat7D.Name = "chkSeat7D"
+        chkSeat7D.Size = New Size(46, 46)
+        chkSeat7D.TabIndex = 51
+        chkSeat7D.Text = "D"
+        chkSeat7D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7C
+        ' 
+        chkSeat7C.Appearance = Appearance.Button
+        chkSeat7C.BackColor = Color.MediumSeaGreen
+        chkSeat7C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7C.FlatStyle = FlatStyle.Flat
+        chkSeat7C.Location = New Point(287, 562)
+        chkSeat7C.Name = "chkSeat7C"
+        chkSeat7C.Size = New Size(46, 46)
+        chkSeat7C.TabIndex = 50
+        chkSeat7C.Text = "C"
+        chkSeat7C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7B
+        ' 
+        chkSeat7B.Appearance = Appearance.Button
+        chkSeat7B.BackColor = Color.MediumSeaGreen
+        chkSeat7B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7B.FlatStyle = FlatStyle.Flat
+        chkSeat7B.Location = New Point(235, 562)
+        chkSeat7B.Name = "chkSeat7B"
+        chkSeat7B.Size = New Size(46, 46)
+        chkSeat7B.TabIndex = 49
+        chkSeat7B.Text = "B"
+        chkSeat7B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat7A
+        ' 
+        chkSeat7A.Appearance = Appearance.Button
+        chkSeat7A.BackColor = Color.MediumSeaGreen
+        chkSeat7A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat7A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat7A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat7A.FlatStyle = FlatStyle.Flat
+        chkSeat7A.Location = New Point(183, 562)
+        chkSeat7A.Name = "chkSeat7A"
+        chkSeat7A.Size = New Size(46, 46)
+        chkSeat7A.TabIndex = 48
+        chkSeat7A.Text = "A"
+        chkSeat7A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat7A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6E
+        ' 
+        chkSeat6E.Appearance = Appearance.Button
+        chkSeat6E.BackColor = Color.MediumSeaGreen
+        chkSeat6E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat6E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6E.FlatStyle = FlatStyle.Flat
+        chkSeat6E.Location = New Point(410, 490)
+        chkSeat6E.Name = "chkSeat6E"
+        chkSeat6E.Size = New Size(46, 46)
+        chkSeat6E.TabIndex = 41
+        chkSeat6E.Text = "E"
+        chkSeat6E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6F
+        ' 
+        chkSeat6F.Appearance = Appearance.Button
+        chkSeat6F.BackColor = Color.MediumSeaGreen
+        chkSeat6F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat6F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6F.FlatStyle = FlatStyle.Flat
+        chkSeat6F.Location = New Point(462, 490)
+        chkSeat6F.Name = "chkSeat6F"
+        chkSeat6F.Size = New Size(46, 46)
+        chkSeat6F.TabIndex = 40
+        chkSeat6F.Text = "F"
+        chkSeat6F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6D
+        ' 
+        chkSeat6D.Appearance = Appearance.Button
+        chkSeat6D.BackColor = Color.MediumSeaGreen
+        chkSeat6D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat6D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6D.FlatStyle = FlatStyle.Flat
+        chkSeat6D.Location = New Point(358, 490)
+        chkSeat6D.Name = "chkSeat6D"
+        chkSeat6D.Size = New Size(46, 46)
+        chkSeat6D.TabIndex = 39
+        chkSeat6D.Text = "D"
+        chkSeat6D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6C
+        ' 
+        chkSeat6C.Appearance = Appearance.Button
+        chkSeat6C.BackColor = Color.MediumSeaGreen
+        chkSeat6C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6C.FlatStyle = FlatStyle.Flat
+        chkSeat6C.Location = New Point(287, 490)
+        chkSeat6C.Name = "chkSeat6C"
+        chkSeat6C.Size = New Size(46, 46)
+        chkSeat6C.TabIndex = 38
+        chkSeat6C.Text = "C"
+        chkSeat6C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6B
+        ' 
+        chkSeat6B.Appearance = Appearance.Button
+        chkSeat6B.BackColor = Color.MediumSeaGreen
+        chkSeat6B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6B.FlatStyle = FlatStyle.Flat
+        chkSeat6B.Location = New Point(235, 490)
+        chkSeat6B.Name = "chkSeat6B"
+        chkSeat6B.Size = New Size(46, 46)
+        chkSeat6B.TabIndex = 37
+        chkSeat6B.Text = "B"
+        chkSeat6B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat6A
+        ' 
+        chkSeat6A.Appearance = Appearance.Button
+        chkSeat6A.BackColor = Color.MediumSeaGreen
+        chkSeat6A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat6A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat6A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat6A.FlatStyle = FlatStyle.Flat
+        chkSeat6A.Location = New Point(183, 490)
+        chkSeat6A.Name = "chkSeat6A"
+        chkSeat6A.Size = New Size(46, 46)
+        chkSeat6A.TabIndex = 36
+        chkSeat6A.Text = "A"
+        chkSeat6A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat6A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4E
+        ' 
+        chkSeat4E.Appearance = Appearance.Button
+        chkSeat4E.BackColor = Color.MediumSeaGreen
+        chkSeat4E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat4E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4E.FlatStyle = FlatStyle.Flat
+        chkSeat4E.Location = New Point(410, 310)
+        chkSeat4E.Name = "chkSeat4E"
+        chkSeat4E.Size = New Size(46, 46)
+        chkSeat4E.TabIndex = 35
+        chkSeat4E.Text = "E"
+        chkSeat4E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4F
+        ' 
+        chkSeat4F.Appearance = Appearance.Button
+        chkSeat4F.BackColor = Color.MediumSeaGreen
+        chkSeat4F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat4F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4F.FlatStyle = FlatStyle.Flat
+        chkSeat4F.Location = New Point(462, 310)
+        chkSeat4F.Name = "chkSeat4F"
+        chkSeat4F.Size = New Size(46, 46)
+        chkSeat4F.TabIndex = 34
+        chkSeat4F.Text = "F"
+        chkSeat4F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4D
+        ' 
+        chkSeat4D.Appearance = Appearance.Button
+        chkSeat4D.BackColor = Color.MediumSeaGreen
+        chkSeat4D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat4D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4D.FlatStyle = FlatStyle.Flat
+        chkSeat4D.Location = New Point(358, 310)
+        chkSeat4D.Name = "chkSeat4D"
+        chkSeat4D.Size = New Size(46, 46)
+        chkSeat4D.TabIndex = 33
+        chkSeat4D.Text = "D"
+        chkSeat4D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4C
+        ' 
+        chkSeat4C.Appearance = Appearance.Button
+        chkSeat4C.BackColor = Color.MediumSeaGreen
+        chkSeat4C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4C.FlatStyle = FlatStyle.Flat
+        chkSeat4C.Location = New Point(287, 310)
+        chkSeat4C.Name = "chkSeat4C"
+        chkSeat4C.Size = New Size(46, 46)
+        chkSeat4C.TabIndex = 32
+        chkSeat4C.Text = "C"
+        chkSeat4C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4B
+        ' 
+        chkSeat4B.Appearance = Appearance.Button
+        chkSeat4B.BackColor = Color.Gray
+        chkSeat4B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4B.FlatStyle = FlatStyle.Flat
+        chkSeat4B.Location = New Point(235, 310)
+        chkSeat4B.Name = "chkSeat4B"
+        chkSeat4B.Size = New Size(46, 46)
+        chkSeat4B.TabIndex = 31
+        chkSeat4B.Text = "B"
+        chkSeat4B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat4A
+        ' 
+        chkSeat4A.Appearance = Appearance.Button
+        chkSeat4A.BackColor = Color.Gray
+        chkSeat4A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat4A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat4A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat4A.FlatStyle = FlatStyle.Flat
+        chkSeat4A.Location = New Point(183, 310)
+        chkSeat4A.Name = "chkSeat4A"
+        chkSeat4A.Size = New Size(46, 46)
+        chkSeat4A.TabIndex = 30
+        chkSeat4A.Text = "A"
+        chkSeat4A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat4A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3E
+        ' 
+        chkSeat3E.Appearance = Appearance.Button
+        chkSeat3E.BackColor = Color.MediumSeaGreen
+        chkSeat3E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat3E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3E.FlatStyle = FlatStyle.Flat
+        chkSeat3E.Location = New Point(410, 217)
+        chkSeat3E.Name = "chkSeat3E"
+        chkSeat3E.Size = New Size(46, 46)
+        chkSeat3E.TabIndex = 29
+        chkSeat3E.Text = "E"
+        chkSeat3E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3F
+        ' 
+        chkSeat3F.Appearance = Appearance.Button
+        chkSeat3F.BackColor = Color.MediumSeaGreen
+        chkSeat3F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat3F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3F.FlatStyle = FlatStyle.Flat
+        chkSeat3F.Location = New Point(462, 217)
+        chkSeat3F.Name = "chkSeat3F"
+        chkSeat3F.Size = New Size(46, 46)
+        chkSeat3F.TabIndex = 28
+        chkSeat3F.Text = "F"
+        chkSeat3F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3D
+        ' 
+        chkSeat3D.Appearance = Appearance.Button
+        chkSeat3D.BackColor = Color.MediumSeaGreen
+        chkSeat3D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat3D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3D.FlatStyle = FlatStyle.Flat
+        chkSeat3D.Location = New Point(358, 217)
+        chkSeat3D.Name = "chkSeat3D"
+        chkSeat3D.Size = New Size(46, 46)
+        chkSeat3D.TabIndex = 27
+        chkSeat3D.Text = "D"
+        chkSeat3D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3C
+        ' 
+        chkSeat3C.Appearance = Appearance.Button
+        chkSeat3C.BackColor = Color.Gray
+        chkSeat3C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3C.FlatStyle = FlatStyle.Flat
+        chkSeat3C.Location = New Point(287, 217)
+        chkSeat3C.Name = "chkSeat3C"
+        chkSeat3C.Size = New Size(46, 46)
+        chkSeat3C.TabIndex = 26
+        chkSeat3C.Text = "C"
+        chkSeat3C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3B
+        ' 
+        chkSeat3B.Appearance = Appearance.Button
+        chkSeat3B.BackColor = Color.Gray
+        chkSeat3B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3B.FlatStyle = FlatStyle.Flat
+        chkSeat3B.Location = New Point(235, 217)
+        chkSeat3B.Name = "chkSeat3B"
+        chkSeat3B.Size = New Size(46, 46)
+        chkSeat3B.TabIndex = 25
+        chkSeat3B.Text = "B"
+        chkSeat3B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat3A
+        ' 
+        chkSeat3A.Appearance = Appearance.Button
+        chkSeat3A.BackColor = Color.MediumSeaGreen
+        chkSeat3A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat3A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat3A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat3A.FlatStyle = FlatStyle.Flat
+        chkSeat3A.Location = New Point(183, 217)
+        chkSeat3A.Name = "chkSeat3A"
+        chkSeat3A.Size = New Size(46, 46)
+        chkSeat3A.TabIndex = 24
+        chkSeat3A.Text = "A"
+        chkSeat3A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat3A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5E
+        ' 
+        chkSeat5E.Appearance = Appearance.Button
+        chkSeat5E.BackColor = Color.MediumSeaGreen
+        chkSeat5E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat5E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5E.FlatStyle = FlatStyle.Flat
+        chkSeat5E.Location = New Point(410, 390)
+        chkSeat5E.Name = "chkSeat5E"
+        chkSeat5E.Size = New Size(46, 46)
+        chkSeat5E.TabIndex = 23
+        chkSeat5E.Text = "E"
+        chkSeat5E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5F
+        ' 
+        chkSeat5F.Appearance = Appearance.Button
+        chkSeat5F.BackColor = Color.MediumSeaGreen
+        chkSeat5F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat5F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5F.FlatStyle = FlatStyle.Flat
+        chkSeat5F.Location = New Point(462, 390)
+        chkSeat5F.Name = "chkSeat5F"
+        chkSeat5F.Size = New Size(46, 46)
+        chkSeat5F.TabIndex = 22
+        chkSeat5F.Text = "F"
+        chkSeat5F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5D
+        ' 
+        chkSeat5D.Appearance = Appearance.Button
+        chkSeat5D.BackColor = Color.MediumSeaGreen
+        chkSeat5D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat5D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5D.FlatStyle = FlatStyle.Flat
+        chkSeat5D.Location = New Point(358, 390)
+        chkSeat5D.Name = "chkSeat5D"
+        chkSeat5D.Size = New Size(46, 46)
+        chkSeat5D.TabIndex = 21
+        chkSeat5D.Text = "D"
+        chkSeat5D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5C
+        ' 
+        chkSeat5C.Appearance = Appearance.Button
+        chkSeat5C.BackColor = Color.MediumSeaGreen
+        chkSeat5C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5C.FlatStyle = FlatStyle.Flat
+        chkSeat5C.Location = New Point(287, 390)
+        chkSeat5C.Name = "chkSeat5C"
+        chkSeat5C.Size = New Size(46, 46)
+        chkSeat5C.TabIndex = 20
+        chkSeat5C.Text = "C"
+        chkSeat5C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5B
+        ' 
+        chkSeat5B.Appearance = Appearance.Button
+        chkSeat5B.BackColor = Color.MediumSeaGreen
+        chkSeat5B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5B.FlatStyle = FlatStyle.Flat
+        chkSeat5B.Location = New Point(235, 390)
+        chkSeat5B.Name = "chkSeat5B"
+        chkSeat5B.Size = New Size(46, 46)
+        chkSeat5B.TabIndex = 19
+        chkSeat5B.Text = "B"
+        chkSeat5B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat5A
+        ' 
+        chkSeat5A.Appearance = Appearance.Button
+        chkSeat5A.BackColor = Color.MediumSeaGreen
+        chkSeat5A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat5A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat5A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat5A.FlatStyle = FlatStyle.Flat
+        chkSeat5A.Location = New Point(183, 390)
+        chkSeat5A.Name = "chkSeat5A"
+        chkSeat5A.Size = New Size(46, 46)
+        chkSeat5A.TabIndex = 18
+        chkSeat5A.Text = "A"
+        chkSeat5A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat5A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2E
+        ' 
+        chkSeat2E.Appearance = Appearance.Button
+        chkSeat2E.BackColor = Color.MediumSeaGreen
+        chkSeat2E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat2E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2E.FlatStyle = FlatStyle.Flat
+        chkSeat2E.Location = New Point(410, 98)
+        chkSeat2E.Name = "chkSeat2E"
+        chkSeat2E.Size = New Size(46, 46)
+        chkSeat2E.TabIndex = 11
+        chkSeat2E.Text = "E"
+        chkSeat2E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1E
+        ' 
+        chkSeat1E.Appearance = Appearance.Button
+        chkSeat1E.BackColor = Color.MediumSeaGreen
+        chkSeat1E.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1E.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1E.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat1E.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1E.FlatStyle = FlatStyle.Flat
+        chkSeat1E.Location = New Point(410, 22)
+        chkSeat1E.Name = "chkSeat1E"
+        chkSeat1E.RightToLeft = RightToLeft.No
+        chkSeat1E.Size = New Size(46, 46)
+        chkSeat1E.TabIndex = 5
+        chkSeat1E.Text = "E"
+        chkSeat1E.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1E.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2F
+        ' 
+        chkSeat2F.Appearance = Appearance.Button
+        chkSeat2F.BackColor = Color.MediumSeaGreen
+        chkSeat2F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat2F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2F.FlatStyle = FlatStyle.Flat
+        chkSeat2F.Location = New Point(462, 98)
+        chkSeat2F.Name = "chkSeat2F"
+        chkSeat2F.Size = New Size(46, 46)
+        chkSeat2F.TabIndex = 10
+        chkSeat2F.Text = "F"
+        chkSeat2F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1F
+        ' 
+        chkSeat1F.Appearance = Appearance.Button
+        chkSeat1F.BackColor = Color.MediumSeaGreen
+        chkSeat1F.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1F.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1F.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat1F.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1F.FlatStyle = FlatStyle.Flat
+        chkSeat1F.Location = New Point(462, 22)
+        chkSeat1F.Name = "chkSeat1F"
+        chkSeat1F.RightToLeft = RightToLeft.No
+        chkSeat1F.Size = New Size(46, 46)
+        chkSeat1F.TabIndex = 4
+        chkSeat1F.Text = "F"
+        chkSeat1F.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1F.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2D
+        ' 
+        chkSeat2D.Appearance = Appearance.Button
+        chkSeat2D.BackColor = Color.MediumSeaGreen
+        chkSeat2D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat2D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2D.FlatStyle = FlatStyle.Flat
+        chkSeat2D.Location = New Point(358, 98)
+        chkSeat2D.Name = "chkSeat2D"
+        chkSeat2D.Size = New Size(46, 46)
+        chkSeat2D.TabIndex = 9
+        chkSeat2D.Text = "D"
+        chkSeat2D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1D
+        ' 
+        chkSeat1D.Appearance = Appearance.Button
+        chkSeat1D.BackColor = Color.MediumSeaGreen
+        chkSeat1D.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1D.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1D.FlatAppearance.MouseDownBackColor = Color.White
+        chkSeat1D.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1D.FlatStyle = FlatStyle.Flat
+        chkSeat1D.Location = New Point(358, 22)
+        chkSeat1D.Name = "chkSeat1D"
+        chkSeat1D.RightToLeft = RightToLeft.No
+        chkSeat1D.Size = New Size(46, 46)
+        chkSeat1D.TabIndex = 3
+        chkSeat1D.Text = "D"
+        chkSeat1D.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1D.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2C
+        ' 
+        chkSeat2C.Appearance = Appearance.Button
+        chkSeat2C.BackColor = Color.MediumSeaGreen
+        chkSeat2C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2C.FlatStyle = FlatStyle.Flat
+        chkSeat2C.Location = New Point(287, 98)
+        chkSeat2C.Name = "chkSeat2C"
+        chkSeat2C.Size = New Size(46, 46)
+        chkSeat2C.TabIndex = 8
+        chkSeat2C.Text = "C"
+        chkSeat2C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2B
+        ' 
+        chkSeat2B.Appearance = Appearance.Button
+        chkSeat2B.BackColor = Color.MediumSeaGreen
+        chkSeat2B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2B.FlatStyle = FlatStyle.Flat
+        chkSeat2B.Location = New Point(235, 98)
+        chkSeat2B.Name = "chkSeat2B"
+        chkSeat2B.Size = New Size(46, 46)
+        chkSeat2B.TabIndex = 7
+        chkSeat2B.Text = "B"
+        chkSeat2B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1C
+        ' 
+        chkSeat1C.Appearance = Appearance.Button
+        chkSeat1C.BackColor = Color.MediumSeaGreen
+        chkSeat1C.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1C.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1C.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1C.FlatStyle = FlatStyle.Flat
+        chkSeat1C.Location = New Point(287, 22)
+        chkSeat1C.Name = "chkSeat1C"
+        chkSeat1C.RightToLeft = RightToLeft.No
+        chkSeat1C.Size = New Size(46, 46)
+        chkSeat1C.TabIndex = 2
+        chkSeat1C.Text = "C"
+        chkSeat1C.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1C.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat2A
+        ' 
+        chkSeat2A.Appearance = Appearance.Button
+        chkSeat2A.BackColor = Color.MediumSeaGreen
+        chkSeat2A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat2A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat2A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat2A.FlatStyle = FlatStyle.Flat
+        chkSeat2A.Location = New Point(183, 98)
+        chkSeat2A.Name = "chkSeat2A"
+        chkSeat2A.Size = New Size(46, 46)
+        chkSeat2A.TabIndex = 6
+        chkSeat2A.Text = "A"
+        chkSeat2A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat2A.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1B
+        ' 
+        chkSeat1B.Appearance = Appearance.Button
+        chkSeat1B.BackColor = Color.MediumSeaGreen
+        chkSeat1B.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1B.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1B.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1B.FlatStyle = FlatStyle.Flat
+        chkSeat1B.Location = New Point(235, 22)
+        chkSeat1B.Name = "chkSeat1B"
+        chkSeat1B.RightToLeft = RightToLeft.No
+        chkSeat1B.Size = New Size(46, 46)
+        chkSeat1B.TabIndex = 1
+        chkSeat1B.Text = "B"
+        chkSeat1B.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1B.UseVisualStyleBackColor = False
+        ' 
+        ' chkSeat1A
+        ' 
+        chkSeat1A.Appearance = Appearance.Button
+        chkSeat1A.BackColor = Color.MediumSeaGreen
+        chkSeat1A.CheckAlign = ContentAlignment.MiddleCenter
+        chkSeat1A.FlatAppearance.CheckedBackColor = Color.DeepSkyBlue
+        chkSeat1A.FlatAppearance.MouseOverBackColor = Color.DeepSkyBlue
+        chkSeat1A.FlatStyle = FlatStyle.Flat
+        chkSeat1A.Location = New Point(183, 22)
+        chkSeat1A.Name = "chkSeat1A"
+        chkSeat1A.RightToLeft = RightToLeft.No
+        chkSeat1A.Size = New Size(46, 46)
+        chkSeat1A.TabIndex = 0
+        chkSeat1A.Text = "A"
+        chkSeat1A.TextAlign = ContentAlignment.MiddleCenter
+        chkSeat1A.UseVisualStyleBackColor = False
+        ' 
+        ' lblAvailable
+        ' 
+        lblAvailable.AutoSize = True
+        lblAvailable.Location = New Point(36, 12)
+        lblAvailable.Name = "lblAvailable"
+        lblAvailable.Size = New Size(55, 15)
+        lblAvailable.TabIndex = 102
+        lblAvailable.Text = "Available"
+        ' 
+        ' lblSelected
+        ' 
+        lblSelected.AutoSize = True
+        lblSelected.Location = New Point(36, 42)
+        lblSelected.Name = "lblSelected"
+        lblSelected.Size = New Size(51, 15)
+        lblSelected.TabIndex = 103
+        lblSelected.Text = "Selected"
+        ' 
+        ' lblTaken
+        ' 
+        lblTaken.AutoSize = True
+        lblTaken.Location = New Point(36, 72)
+        lblTaken.Name = "lblTaken"
+        lblTaken.Size = New Size(37, 15)
+        lblTaken.TabIndex = 104
+        lblTaken.Text = "Taken"
+        ' 
+        ' pnlSeatLegend
+        ' 
+        pnlSeatLegend.BackColor = Color.White
+        pnlSeatLegend.BorderStyle = BorderStyle.FixedSingle
+        pnlSeatLegend.Controls.Add(lblAvailable)
+        pnlSeatLegend.Controls.Add(lblSelected)
+        pnlSeatLegend.Controls.Add(lblTaken)
+        pnlSeatLegend.Controls.Add(pnlAvailableColor)
+        pnlSeatLegend.Controls.Add(pnlSelectedColor)
+        pnlSeatLegend.Controls.Add(pnlTakenColor)
+        pnlSeatLegend.Location = New Point(6, 22)
+        pnlSeatLegend.Name = "pnlSeatLegend"
+        pnlSeatLegend.Size = New Size(140, 100)
+        pnlSeatLegend.TabIndex = 102
+        ' 
+        ' pnlAvailableColor
+        ' 
+        pnlAvailableColor.BackColor = Color.MediumSeaGreen
+        pnlAvailableColor.BorderStyle = BorderStyle.FixedSingle
+        pnlAvailableColor.Location = New Point(10, 10)
+        pnlAvailableColor.Name = "pnlAvailableColor"
+        pnlAvailableColor.Size = New Size(18, 18)
+        pnlAvailableColor.TabIndex = 105
+        ' 
+        ' pnlSelectedColor
+        ' 
+        pnlSelectedColor.BackColor = Color.DeepSkyBlue
+        pnlSelectedColor.BorderStyle = BorderStyle.FixedSingle
+        pnlSelectedColor.Location = New Point(10, 40)
+        pnlSelectedColor.Name = "pnlSelectedColor"
+        pnlSelectedColor.Size = New Size(18, 18)
+        pnlSelectedColor.TabIndex = 106
+        ' 
+        ' pnlTakenColor
+        ' 
+        pnlTakenColor.BackColor = Color.Gray
+        pnlTakenColor.BorderStyle = BorderStyle.FixedSingle
+        pnlTakenColor.Location = New Point(10, 70)
+        pnlTakenColor.Name = "pnlTakenColor"
+        pnlTakenColor.Size = New Size(18, 18)
+        pnlTakenColor.TabIndex = 107
+        ' 
+        ' btnCheckout
+        ' 
+        btnCheckout.Anchor = AnchorStyles.Bottom Or AnchorStyles.Right
+        btnCheckout.Location = New Point(540, 985)
+        btnCheckout.Name = "btnCheckout"
+        btnCheckout.Size = New Size(140, 40)
+        btnCheckout.TabIndex = 410
+        btnCheckout.Text = "Checkout"
+        btnCheckout.UseVisualStyleBackColor = True
+        ' 
+        ' btnBack
+        ' 
+        btnBack.Anchor = AnchorStyles.Bottom Or AnchorStyles.Left
+        btnBack.Location = New Point(12, 985)
+        btnBack.Name = "btnBack"
+        btnBack.Size = New Size(140, 40)
+        btnBack.TabIndex = 411
+        btnBack.Text = "Back to Main Menu"
+        btnBack.UseVisualStyleBackColor = True
         ' 
         ' FormJakeK
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
+        AutoScroll = True
         ClientSize = New Size(716, 1061)
-        Controls.Add(GroupBox1)
+        Controls.Add(grpSeats)
         Name = "FormJakeK"
         Text = "Jake K"
-        GroupBox1.ResumeLayout(False)
-        GroupBox1.PerformLayout()
-        SeatLegend.ResumeLayout(False)
-        SeatLegend.PerformLayout()
+        grpSeats.ResumeLayout(False)
+        grpSeats.PerformLayout()
+        pnlSeatLegend.ResumeLayout(False)
+        pnlSeatLegend.PerformLayout()
         ResumeLayout(False)
     End Sub
-    Friend WithEvents GroupBox1 As GroupBox
-    Friend WithEvents CheckBox1 As CheckBox
-    Friend WithEvents CheckBox79 As CheckBox
-    Friend WithEvents CheckBox80 As CheckBox
-    Friend WithEvents CheckBox81 As CheckBox
-    Friend WithEvents CheckBox82 As CheckBox
-    Friend WithEvents CheckBox83 As CheckBox
-    Friend WithEvents CheckBox84 As CheckBox
-    Friend WithEvents CheckBox85 As CheckBox
-    Friend WithEvents CheckBox86 As CheckBox
-    Friend WithEvents CheckBox87 As CheckBox
-    Friend WithEvents CheckBox88 As CheckBox
-    Friend WithEvents CheckBox89 As CheckBox
-    Friend WithEvents CheckBox90 As CheckBox
-    Friend WithEvents CheckBox67 As CheckBox
-    Friend WithEvents CheckBox68 As CheckBox
-    Friend WithEvents CheckBox69 As CheckBox
-    Friend WithEvents CheckBox70 As CheckBox
-    Friend WithEvents CheckBox71 As CheckBox
-    Friend WithEvents CheckBox72 As CheckBox
-    Friend WithEvents CheckBox55 As CheckBox
-    Friend WithEvents CheckBox56 As CheckBox
-    Friend WithEvents CheckBox57 As CheckBox
-    Friend WithEvents CheckBox58 As CheckBox
-    Friend WithEvents CheckBox59 As CheckBox
-    Friend WithEvents CheckBox60 As CheckBox
-    Friend WithEvents CheckBox61 As CheckBox
-    Friend WithEvents CheckBox62 As CheckBox
-    Friend WithEvents CheckBox63 As CheckBox
-    Friend WithEvents CheckBox64 As CheckBox
-    Friend WithEvents CheckBox65 As CheckBox
-    Friend WithEvents CheckBox66 As CheckBox
-    Friend WithEvents CheckBox37 As CheckBox
-    Friend WithEvents CheckBox38 As CheckBox
-    Friend WithEvents CheckBox39 As CheckBox
-    Friend WithEvents CheckBox40 As CheckBox
-    Friend WithEvents CheckBox41 As CheckBox
-    Friend WithEvents CheckBox42 As CheckBox
-    Friend WithEvents CheckBox49 As CheckBox
-    Friend WithEvents CheckBox50 As CheckBox
-    Friend WithEvents CheckBox51 As CheckBox
-    Friend WithEvents CheckBox52 As CheckBox
-    Friend WithEvents CheckBox53 As CheckBox
-    Friend WithEvents CheckBox54 As CheckBox
-    Friend WithEvents CheckBox31 As CheckBox
-    Friend WithEvents CheckBox32 As CheckBox
-    Friend WithEvents CheckBox33 As CheckBox
-    Friend WithEvents CheckBox34 As CheckBox
-    Friend WithEvents CheckBox35 As CheckBox
-    Friend WithEvents CheckBox36 As CheckBox
-    Friend WithEvents CheckBox25 As CheckBox
-    Friend WithEvents CheckBox26 As CheckBox
-    Friend WithEvents CheckBox27 As CheckBox
-    Friend WithEvents CheckBox28 As CheckBox
-    Friend WithEvents CheckBox29 As CheckBox
-    Friend WithEvents CheckBox30 As CheckBox
-    Friend WithEvents CheckBox19 As CheckBox
-    Friend WithEvents CheckBox20 As CheckBox
-    Friend WithEvents CheckBox21 As CheckBox
-    Friend WithEvents CheckBox22 As CheckBox
-    Friend WithEvents CheckBox23 As CheckBox
-    Friend WithEvents CheckBox24 As CheckBox
-    Friend WithEvents CheckBox7 As CheckBox
-    Friend WithEvents CheckBox6 As CheckBox
-    Friend WithEvents CheckBox8 As CheckBox
-    Friend WithEvents CheckBox5 As CheckBox
-    Friend WithEvents CheckBox9 As CheckBox
-    Friend WithEvents CheckBox4 As CheckBox
-    Friend WithEvents CheckBox10 As CheckBox
-    Friend WithEvents CheckBox11 As CheckBox
-    Friend WithEvents CheckBox3 As CheckBox
-    Friend WithEvents CheckBox12 As CheckBox
-    Friend WithEvents CheckBox2 As CheckBox
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label4 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label13 As Label
-    Friend WithEvents Label14 As Label
-    Friend WithEvents LabelTaken As Label
-    Friend WithEvents SeatLegend As Panel
-    Friend WithEvents btnShowDylan As Button
-    Friend WithEvents btnShowJakeR As Button
-    Friend WithEvents AvailableColor As Panel
-    Friend WithEvents SelectedColor As Panel
-    Friend WithEvents TakenColor As Panel
+    Friend WithEvents grpSeats As GroupBox
+    Friend WithEvents chkSeat1A As CheckBox
+    Friend WithEvents chkSeat12E As CheckBox
+    Friend WithEvents chkSeat12F As CheckBox
+    Friend WithEvents chkSeat12D As CheckBox
+    Friend WithEvents chkSeat12C As CheckBox
+    Friend WithEvents chkSeat12B As CheckBox
+    Friend WithEvents chkSeat12A As CheckBox
+    Friend WithEvents chkSeat11E As CheckBox
+    Friend WithEvents chkSeat11F As CheckBox
+    Friend WithEvents chkSeat11D As CheckBox
+    Friend WithEvents chkSeat11C As CheckBox
+    Friend WithEvents chkSeat11B As CheckBox
+    Friend WithEvents chkSeat11A As CheckBox
+    Friend WithEvents chkSeat10E As CheckBox
+    Friend WithEvents chkSeat10F As CheckBox
+    Friend WithEvents chkSeat10D As CheckBox
+    Friend WithEvents chkSeat10C As CheckBox
+    Friend WithEvents chkSeat10B As CheckBox
+    Friend WithEvents chkSeat10A As CheckBox
+    Friend WithEvents chkSeat9E As CheckBox
+    Friend WithEvents chkSeat9F As CheckBox
+    Friend WithEvents chkSeat9D As CheckBox
+    Friend WithEvents chkSeat9C As CheckBox
+    Friend WithEvents chkSeat9B As CheckBox
+    Friend WithEvents chkSeat9A As CheckBox
+    Friend WithEvents chkSeat8E As CheckBox
+    Friend WithEvents chkSeat8F As CheckBox
+    Friend WithEvents chkSeat8D As CheckBox
+    Friend WithEvents chkSeat8C As CheckBox
+    Friend WithEvents chkSeat8B As CheckBox
+    Friend WithEvents chkSeat8A As CheckBox
+    Friend WithEvents chkSeat7E As CheckBox
+    Friend WithEvents chkSeat7F As CheckBox
+    Friend WithEvents chkSeat7D As CheckBox
+    Friend WithEvents chkSeat7C As CheckBox
+    Friend WithEvents chkSeat7B As CheckBox
+    Friend WithEvents chkSeat7A As CheckBox
+    Friend WithEvents chkSeat6E As CheckBox
+    Friend WithEvents chkSeat6F As CheckBox
+    Friend WithEvents chkSeat6D As CheckBox
+    Friend WithEvents chkSeat6C As CheckBox
+    Friend WithEvents chkSeat6B As CheckBox
+    Friend WithEvents chkSeat6A As CheckBox
+    Friend WithEvents chkSeat4E As CheckBox
+    Friend WithEvents chkSeat4F As CheckBox
+    Friend WithEvents chkSeat4D As CheckBox
+    Friend WithEvents chkSeat4C As CheckBox
+    Friend WithEvents chkSeat4B As CheckBox
+    Friend WithEvents chkSeat4A As CheckBox
+    Friend WithEvents chkSeat3E As CheckBox
+    Friend WithEvents chkSeat3F As CheckBox
+    Friend WithEvents chkSeat3D As CheckBox
+    Friend WithEvents chkSeat3C As CheckBox
+    Friend WithEvents chkSeat3B As CheckBox
+    Friend WithEvents chkSeat3A As CheckBox
+    Friend WithEvents chkSeat5E As CheckBox
+    Friend WithEvents chkSeat5F As CheckBox
+    Friend WithEvents chkSeat5D As CheckBox
+    Friend WithEvents chkSeat5C As CheckBox
+    Friend WithEvents chkSeat5B As CheckBox
+    Friend WithEvents chkSeat5A As CheckBox
+    Friend WithEvents chkSeat2E As CheckBox
+    Friend WithEvents chkSeat1E As CheckBox
+    Friend WithEvents chkSeat2F As CheckBox
+    Friend WithEvents chkSeat1F As CheckBox
+    Friend WithEvents chkSeat2D As CheckBox
+    Friend WithEvents chkSeat1D As CheckBox
+    Friend WithEvents chkSeat2C As CheckBox
+    Friend WithEvents chkSeat2B As CheckBox
+    Friend WithEvents chkSeat1C As CheckBox
+    Friend WithEvents chkSeat2A As CheckBox
+    Friend WithEvents chkSeat1B As CheckBox
+    Friend WithEvents lblRow1 As Label
+    Friend WithEvents lblRow2 As Label
+    Friend WithEvents lblRow12 As Label
+    Friend WithEvents lblRow11 As Label
+    Friend WithEvents lblRow10 As Label
+    Friend WithEvents lblRow3 As Label
+    Friend WithEvents lblRow4 As Label
+    Friend WithEvents lblRow5 As Label
+    Friend WithEvents lblRow7 As Label
+    Friend WithEvents lblRow8 As Label
+    Friend WithEvents lblRow6 As Label
+    Friend WithEvents lblRow9 As Label
+    Friend WithEvents lblAvailable As Label
+    Friend WithEvents lblSelected As Label
+    Friend WithEvents lblTaken As Label
+    Friend WithEvents pnlSeatLegend As Panel
+    Friend WithEvents btnCheckout As Button
+    Friend WithEvents btnBack As Button
+    Friend WithEvents pnlAvailableColor As Panel
+    Friend WithEvents pnlSelectedColor As Panel
+    Friend WithEvents pnlTakenColor As Panel
 
 End Class

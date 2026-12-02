@@ -1,17 +1,15 @@
 ﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
 Public Class FormJakeR
-    Private Sub btnShowJakeK_Click(sender As Object, e As EventArgs) Handles btnShowJakeK.Click
-        Me.Hide()
-        FormJakeK.Show()
+    Private Sub btnCheckout_Click(sender As Object, e As EventArgs) Handles btnCheckout.Click
+        Seats.WarnNoSeatsSelected(Me)
     End Sub
 
-    Private Sub btnShowDylan_Click(sender As Object, e As EventArgs) Handles btnShowDylan.Click
-        Me.Hide()
-        FormDylan.Show()
+    Private Sub btnBack_Click(sender As Object, e As EventArgs) Handles btnBack.Click
+        Close()
     End Sub
 
     Private Sub FormJakeR_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
-        Application.Exit()
+        FormStart.Show()
     End Sub
 End Class

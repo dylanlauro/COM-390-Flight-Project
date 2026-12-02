@@ -197,3 +197,80 @@ BEGIN
     ORDER BY ObservationID;
 END;
 GO
+
+IF OBJECT_ID(N'dbo.RegressionCoefficients', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.RegressionCoefficients
+    (
+        FlightID int NOT NULL PRIMARY KEY,
+        A float NOT NULL,
+        B1 float NOT NULL,
+        B2 float NOT NULL,
+        DataPoints int NOT NULL,
+        CalculatedAt datetime2 NOT NULL DEFAULT SYSDATETIME(),
+        FOREIGN KEY (FlightID) REFERENCES dbo.FLIGHT (FlightID)
+    );
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.InsertJakeFlightRegressionData
+    @X1 float,
+    @X2 float,
+    @Y float
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    INSERT INTO dbo.JakeFlightRegressionData (FlightID, ObservationID, X1, X2, Y)
+    SELECT 1, ISNULL(MAX(ObservationID), 0) + 1, @X1, @X2, @Y
+    FROM dbo.JakeFlightRegressionData WITH (UPDLOCK, HOLDLOCK)
+    WHERE FlightID = 1;
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.InsertDylanFlightRegressionData
+    @X1 float,
+    @X2 float,
+    @Y float
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    INSERT INTO dbo.DylanFlightRegressionData (FlightID, ObservationID, X1, X2, Y)
+    SELECT 2, ISNULL(MAX(ObservationID), 0) + 1, @X1, @X2, @Y
+    FROM dbo.DylanFlightRegressionData WITH (UPDLOCK, HOLDLOCK)
+    WHERE FlightID = 2;
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.SaveRegressionCoefficients
+    @FlightID int,
+    @A float,
+    @B1 float,
+    @B2 float,
+    @DataPoints int
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    UPDATE dbo.RegressionCoefficients
+    SET A = @A, B1 = @B1, B2 = @B2, DataPoints = @DataPoints, CalculatedAt = SYSDATETIME()
+    WHERE FlightID = @FlightID;
+
+    IF @@ROWCOUNT = 0
+        INSERT INTO dbo.RegressionCoefficients (FlightID, A, B1, B2, DataPoints)
+        VALUES (@FlightID, @A, @B1, @B2, @DataPoints);
+END;
+GO
+
+CREATE OR ALTER PROCEDURE dbo.GetRegressionCoefficients
+    @FlightID int
+AS
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT A, B1, B2, DataPoints, CalculatedAt
+    FROM dbo.RegressionCoefficients
+    WHERE FlightID = @FlightID;
+END;
+GO
