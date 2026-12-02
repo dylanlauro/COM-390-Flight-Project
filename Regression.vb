@@ -1,79 +1,49 @@
-' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
+﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
 Imports System.Data
-Imports Microsoft.Data.SqlClient
 
 Module Regression
-    Dim sumy_2, sumx1_2, sumx2_2 As Double
-    Dim sumx1y, sumx2y, sumx1x2 As Double
     Public a, b1, b2 As Double
+    Public n As Integer
 
-    Public Sub Regression()
-        Dim X1List As New List(Of Double)()
-        Dim X2List As New List(Of Double)()
-        Dim YList As New List(Of Double)()
+    Public Function Recalculate(data As DataTable) As Boolean
+        Dim count As Integer = data.Rows.Count
+        If count < 3 Then Return False
 
-        Using connection As SqlConnection = SQL.GetConnection()
-            connection.Open()
+        Dim X1(count - 1), X2(count - 1), Y(count - 1) As Double
+        For i As Integer = 0 To count - 1
+            X1(i) = Convert.ToDouble(data.Rows(i)("X1"))
+            X2(i) = Convert.ToDouble(data.Rows(i)("X2"))
+            Y(i) = Convert.ToDouble(data.Rows(i)("Y"))
+        Next
 
-            Using command As New SqlCommand(SQL.RegressionSetting(), connection)
-                command.CommandType = CommandType.StoredProcedure
+        Dim sumY As Double = CalcSum(Y)
+        Dim sumX1 As Double = CalcSum(X1)
+        Dim sumX2 As Double = CalcSum(X2)
 
-                Using reader As SqlDataReader = command.ExecuteReader()
-                    While reader.Read()
-                        X1List.Add(Convert.ToDouble(reader("X1")))
-                        X2List.Add(Convert.ToDouble(reader("X2")))
-                        YList.Add(Convert.ToDouble(reader("Y")))
-                    End While
-                End Using
-            End Using
-        End Using
+        Dim avgY As Double = CalcMean(sumY, count)
+        Dim avgX1 As Double = CalcMean(sumX1, count)
+        Dim avgX2 As Double = CalcMean(sumX2, count)
 
-        Dim X1() As Double = X1List.ToArray()
-        Dim X2() As Double = X2List.ToArray()
-        Dim Y() As Double = YList.ToArray()
+        Dim ssX1 As Double = CalcSumOfSquares(X1) - (Math.Pow(sumX1, 2) / count)
+        Dim ssX2 As Double = CalcSumOfSquares(X2) - (Math.Pow(sumX2, 2) / count)
+        Dim spX1Y As Double = CalcSumOfVar(Y, X1) - ((sumX1 * sumY) / count)
+        Dim spX2Y As Double = CalcSumOfVar(Y, X2) - ((sumX2 * sumY) / count)
+        Dim spX1X2 As Double = CalcSumOfVar(X1, X2) - ((sumX1 * sumX2) / count)
 
-        Dim avgY, avgX1, avgX2 As Double
-        Dim sumY, sumX1, sumX2 As Double
-        Dim sumSQY, sumSQX1, sumSQX2 As Double
-        Dim sumYX1, sumYX2, sumX1X2 As Double
+        Dim denominator As Double = ssX1 * ssX2 - spX1X2 * spX1X2
+        If Math.Abs(denominator) < 0.000000001 Then Return False
 
-        Dim n = Y.Length
-
-        sumY = CalcSum(Y)
-        avgY = CalcMean(sumY, Y.Length)
-
-        sumX1 = CalcSum(X1)
-        avgX1 = CalcMean(sumX1, X1.Length)
-
-        sumX2 = CalcSum(X2)
-        avgX2 = CalcMean(sumX2, X2.Length)
-
-        sumSQY = CalcSumOfSquares(Y)
-        sumSQX1 = CalcSumOfSquares(X1)
-        sumSQX2 = CalcSumOfSquares(X2)
-
-        sumYX1 = CalcSumOfVar(Y, X1)
-        sumYX2 = CalcSumOfVar(Y, X2)
-        sumX1X2 = CalcSumOfVar(X1, X2)
-
-        sumy_2 = sumSQY - (Math.Pow(sumY, 2) / n)
-        sumx1_2 = sumSQX1 - (Math.Pow(sumX1, 2) / n)
-        sumx2_2 = sumSQX2 - (Math.Pow(sumX2, 2) / n)
-
-        sumx1y = sumYX1 - ((sumX1 * sumY) / n)
-        sumx2y = sumYX2 - ((sumX2 * sumY) / n)
-        FlightProject.Regression.sumx1x2 = sumX1X2 - ((sumX1 * sumX2) / n)
-
-        b1 = (sumx2_2 * sumx1y - FlightProject.Regression.sumx1x2 * sumx2y) / (sumx1_2 * sumx2_2 - FlightProject.Regression.sumx1x2 * FlightProject.Regression.sumx1x2)
-        b2 = (sumx1_2 * sumx2y - FlightProject.Regression.sumx1x2 * sumx1y) / (sumx1_2 * sumx2_2 - FlightProject.Regression.sumx1x2 * FlightProject.Regression.sumx1x2)
-
+        b1 = (ssX2 * spX1Y - spX1X2 * spX2Y) / denominator
+        b2 = (ssX1 * spX2Y - spX1X2 * spX1Y) / denominator
         a = avgY - b1 * avgX1 - b2 * avgX2
+        n = count
+        Return True
+    End Function
 
-        System.Windows.Forms.MessageBox.Show(
-            "b1 = " & b1 & vbCrLf & "b2 = " & b2 & vbCrLf & "a = " & a,
-            "Here are your regression results")
-    End Sub
+    Public Function Predict(x1 As Double, x2 As Double) As Double
+        Return a + b1 * x1 + b2 * x2
+    End Function
 
     Public Function CalcMean(sum As Double, N As Integer) As Double
         Dim avg As Double = 0

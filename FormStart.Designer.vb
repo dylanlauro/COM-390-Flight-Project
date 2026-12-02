@@ -1,4 +1,4 @@
-<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class FormStart
     Inherits System.Windows.Forms.Form
 
@@ -22,69 +22,115 @@ Partial Class FormStart
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        lblChooseFlight = New Label()
-        btnShowJakeK = New Button()
+        lblTitle = New Label()
+        lblSubtitle = New Label()
+        grpMembers = New GroupBox()
         btnShowDylan = New Button()
+        btnShowJakeK = New Button()
         btnShowJakeR = New Button()
+        btnShowRegression = New Button()
+        grpMembers.SuspendLayout()
         SuspendLayout()
         '
-        ' lblChooseFlight
+        ' lblTitle
         '
-        lblChooseFlight.AutoSize = True
-        lblChooseFlight.Font = New Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        lblChooseFlight.Location = New Point(100, 24)
-        lblChooseFlight.Name = "lblChooseFlight"
-        lblChooseFlight.Size = New Size(156, 25)
-        lblChooseFlight.TabIndex = 0
-        lblChooseFlight.Text = "Choose a flight"
+        lblTitle.Font = New Font("Segoe UI", 16F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        lblTitle.Location = New Point(0, 18)
+        lblTitle.Name = "lblTitle"
+        lblTitle.Size = New Size(420, 34)
+        lblTitle.TabIndex = 0
+        lblTitle.Text = "COM 390 Flight Project"
+        lblTitle.TextAlign = ContentAlignment.MiddleCenter
         '
-        ' btnShowJakeK
+        ' lblSubtitle
         '
-        btnShowJakeK.Location = New Point(70, 72)
-        btnShowJakeK.Name = "btnShowJakeK"
-        btnShowJakeK.Size = New Size(220, 40)
-        btnShowJakeK.TabIndex = 1
-        btnShowJakeK.Text = "Show Jake K"
-        btnShowJakeK.UseVisualStyleBackColor = True
+        lblSubtitle.ForeColor = Color.DimGray
+        lblSubtitle.Location = New Point(0, 54)
+        lblSubtitle.Name = "lblSubtitle"
+        lblSubtitle.Size = New Size(420, 20)
+        lblSubtitle.TabIndex = 1
+        lblSubtitle.Text = "Pick a group member to book seats on their flight"
+        lblSubtitle.TextAlign = ContentAlignment.MiddleCenter
+        '
+        ' grpMembers
+        '
+        grpMembers.Controls.Add(btnShowDylan)
+        grpMembers.Controls.Add(btnShowJakeK)
+        grpMembers.Controls.Add(btnShowJakeR)
+        grpMembers.Font = New Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        grpMembers.Location = New Point(40, 88)
+        grpMembers.Name = "grpMembers"
+        grpMembers.Size = New Size(340, 196)
+        grpMembers.TabIndex = 2
+        grpMembers.TabStop = False
+        grpMembers.Text = "Group Members"
         '
         ' btnShowDylan
         '
-        btnShowDylan.Location = New Point(70, 124)
+        btnShowDylan.Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnShowDylan.Location = New Point(20, 30)
         btnShowDylan.Name = "btnShowDylan"
-        btnShowDylan.Size = New Size(220, 40)
-        btnShowDylan.TabIndex = 2
-        btnShowDylan.Text = "Show Dylan"
+        btnShowDylan.Size = New Size(300, 44)
+        btnShowDylan.TabIndex = 0
+        btnShowDylan.Text = "Dylan Lauro"
         btnShowDylan.UseVisualStyleBackColor = True
+        '
+        ' btnShowJakeK
+        '
+        btnShowJakeK.Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnShowJakeK.Location = New Point(20, 84)
+        btnShowJakeK.Name = "btnShowJakeK"
+        btnShowJakeK.Size = New Size(300, 44)
+        btnShowJakeK.TabIndex = 1
+        btnShowJakeK.Text = "Jake Krumsiek"
+        btnShowJakeK.UseVisualStyleBackColor = True
         '
         ' btnShowJakeR
         '
-        btnShowJakeR.Location = New Point(70, 176)
+        btnShowJakeR.Font = New Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        btnShowJakeR.Location = New Point(20, 138)
         btnShowJakeR.Name = "btnShowJakeR"
-        btnShowJakeR.Size = New Size(220, 40)
-        btnShowJakeR.TabIndex = 3
-        btnShowJakeR.Text = "Show Jake R"
+        btnShowJakeR.Size = New Size(300, 44)
+        btnShowJakeR.TabIndex = 2
+        btnShowJakeR.Text = "Jake Rosa-Chaves"
         btnShowJakeR.UseVisualStyleBackColor = True
+        '
+        ' btnShowRegression
+        '
+        btnShowRegression.BackColor = Color.SteelBlue
+        btnShowRegression.FlatStyle = FlatStyle.Flat
+        btnShowRegression.Font = New Font("Segoe UI", 11F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        btnShowRegression.ForeColor = Color.White
+        btnShowRegression.Location = New Point(40, 300)
+        btnShowRegression.Name = "btnShowRegression"
+        btnShowRegression.Size = New Size(340, 48)
+        btnShowRegression.TabIndex = 3
+        btnShowRegression.Text = "Regression Analysis"
+        btnShowRegression.UseVisualStyleBackColor = False
         '
         ' FormStart
         '
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(360, 248)
-        Controls.Add(lblChooseFlight)
-        Controls.Add(btnShowJakeK)
-        Controls.Add(btnShowDylan)
-        Controls.Add(btnShowJakeR)
+        ClientSize = New Size(420, 372)
+        Controls.Add(lblTitle)
+        Controls.Add(lblSubtitle)
+        Controls.Add(grpMembers)
+        Controls.Add(btnShowRegression)
         FormBorderStyle = FormBorderStyle.FixedSingle
         MaximizeBox = False
         Name = "FormStart"
         StartPosition = FormStartPosition.CenterScreen
         Text = "COM 390 Flight Project"
+        grpMembers.ResumeLayout(False)
         ResumeLayout(False)
-        PerformLayout()
     End Sub
 
-    Friend WithEvents lblChooseFlight As Label
-    Friend WithEvents btnShowJakeK As Button
+    Friend WithEvents lblTitle As Label
+    Friend WithEvents lblSubtitle As Label
+    Friend WithEvents grpMembers As GroupBox
     Friend WithEvents btnShowDylan As Button
+    Friend WithEvents btnShowJakeK As Button
     Friend WithEvents btnShowJakeR As Button
+    Friend WithEvents btnShowRegression As Button
 End Class

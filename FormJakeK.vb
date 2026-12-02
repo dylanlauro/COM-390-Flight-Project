@@ -1,39 +1,19 @@
-' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
+﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
 Public Class FormJakeK
-    Private Sub FormJakeK_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        SQL.CurrentFlight = SQL.FlightData.Jake
+    Private Sub FormJakeK_Shown(sender As Object, e As EventArgs) Handles Me.Shown
+        If Not Seats.LoadSeats(FlightData.Jake, grpSeats) Then Seats.WarnSeatsNotLoaded(Me)
+    End Sub
+
+    Private Sub btnCheckout_Click(sender As Object, e As EventArgs) Handles btnCheckout.Click
+        Seats.Checkout(Me, FlightData.Jake, grpSeats)
+    End Sub
+
+    Private Sub btnBack_Click(sender As Object, e As EventArgs) Handles btnBack.Click
+        Close()
     End Sub
 
     Private Sub FormJakeK_FormClosed(sender As Object, e As FormClosedEventArgs) Handles Me.FormClosed
         FormStart.Show()
-    End Sub
-
-    Private Sub GroupBox1_Enter(sender As Object, e As EventArgs) Handles GroupBox1.Enter
-
-    End Sub
-
-    Private Sub TextBox1_TextChanged(sender As Object, e As EventArgs)
-
-    End Sub
-
-    Private Sub CheckBox1_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBox1.CheckedChanged
-
-    End Sub
-
-    Private Sub CheckBox2_CheckedChanged(sender As Object, e As EventArgs) Handles CheckBox2.CheckedChanged
-
-    End Sub
-
-    Private Sub Label7_Click(sender As Object, e As EventArgs) Handles Label7.Click
-
-    End Sub
-
-    Private Sub Label12_Click(sender As Object, e As EventArgs) Handles Label12.Click
-
-    End Sub
-
-    Private Sub Label13_Click(sender As Object, e As EventArgs) Handles Label13.Click
-
     End Sub
 End Class
