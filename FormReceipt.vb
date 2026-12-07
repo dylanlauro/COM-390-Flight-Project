@@ -1,28 +1,25 @@
 ﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
 Public Class FormReceipt
-    Friend Sub New(flight As FlightData, choices As List(Of SeatChoice))
-        InitializeComponent()
+    Private Sub FormReceipt_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Dim letters As String = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+        Dim random As New Random()
+        Dim code As String = ""
+        For i As Integer = 1 To 6
+            code = code & letters(random.Next(letters.Length))
+        Next
 
-        lblConfirmationCode.Text = NewConfirmationCode()
-        lblFlight.Text = SQL.FlightName(flight)
+        lblConfirmationCode.Text = code
+        lblFlight.Text = Seats.FlightName(Seats.flightID)
         lblPaidAt.Text = "Paid " & DateTime.Now.ToString("MMMM d, yyyy 'at' h:mm tt")
 
-        For Each choice As SeatChoice In choices
-            lvReceipt.Items.Add(New ListViewItem({choice.SeatNumber, choice.Position, choice.Price.ToString("C2")}))
+        For i As Integer = 0 To Seats.seatNumbers.Count - 1
+            Dim item As New ListViewItem(Seats.seatNumbers(i))
+            item.SubItems.Add(Seats.seatPositions(i))
+            item.SubItems.Add(Seats.seatPrices(i).ToString("C2"))
+            lvReceipt.Items.Add(item)
         Next
 
-        Dim total As Decimal = choices.Sum(Function(choice) choice.Price)
-        lblTotal.Text = "Total paid: " & total.ToString("C2")
+        lblTotal.Text = "Total paid: " & Seats.totalPrice.ToString("C2")
     End Sub
-
-    Private Function NewConfirmationCode() As String
-        Const letters As String = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
-        Dim random As New Random()
-        Dim code As New System.Text.StringBuilder()
-        For i As Integer = 1 To 6
-            code.Append(letters(random.Next(letters.Length)))
-        Next
-        Return code.ToString()
-    End Function
 End Class
