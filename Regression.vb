@@ -1,49 +1,53 @@
 ﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
-Imports System.Data
-
 Module Regression
+    Dim sumx1_2, sumx2_2 As Double
+    Dim sumx1y, sumx2y, sumx1x2 As Double
     Public a, b1, b2 As Double
     Public n As Integer
 
-    Public Function Recalculate(data As DataTable) As Boolean
-        Dim count As Integer = data.Rows.Count
-        If count < 3 Then Return False
-
-        Dim X1(count - 1), X2(count - 1), Y(count - 1) As Double
-        For i As Integer = 0 To count - 1
+    Public Sub Calculate(data As DataTable)
+        n = data.Rows.Count
+        Dim X1(n - 1), X2(n - 1), Y(n - 1) As Double
+        For i As Integer = 0 To n - 1
             X1(i) = Convert.ToDouble(data.Rows(i)("X1"))
             X2(i) = Convert.ToDouble(data.Rows(i)("X2"))
             Y(i) = Convert.ToDouble(data.Rows(i)("Y"))
         Next
 
-        Dim sumY As Double = CalcSum(Y)
-        Dim sumX1 As Double = CalcSum(X1)
-        Dim sumX2 As Double = CalcSum(X2)
+        Dim avgY, avgX1, avgX2 As Double
+        Dim sumY, sumX1, sumX2 As Double
+        Dim sumSQX1, sumSQX2 As Double
+        Dim sumYX1, sumYX2, sumX1X2 As Double
 
-        Dim avgY As Double = CalcMean(sumY, count)
-        Dim avgX1 As Double = CalcMean(sumX1, count)
-        Dim avgX2 As Double = CalcMean(sumX2, count)
+        sumY = CalcSum(Y)
+        avgY = CalcMean(sumY, n)
 
-        Dim ssX1 As Double = CalcSumOfSquares(X1) - (Math.Pow(sumX1, 2) / count)
-        Dim ssX2 As Double = CalcSumOfSquares(X2) - (Math.Pow(sumX2, 2) / count)
-        Dim spX1Y As Double = CalcSumOfVar(Y, X1) - ((sumX1 * sumY) / count)
-        Dim spX2Y As Double = CalcSumOfVar(Y, X2) - ((sumX2 * sumY) / count)
-        Dim spX1X2 As Double = CalcSumOfVar(X1, X2) - ((sumX1 * sumX2) / count)
+        sumX1 = CalcSum(X1)
+        avgX1 = CalcMean(sumX1, n)
 
-        Dim denominator As Double = ssX1 * ssX2 - spX1X2 * spX1X2
-        If Math.Abs(denominator) < 0.000000001 Then Return False
+        sumX2 = CalcSum(X2)
+        avgX2 = CalcMean(sumX2, n)
 
-        b1 = (ssX2 * spX1Y - spX1X2 * spX2Y) / denominator
-        b2 = (ssX1 * spX2Y - spX1X2 * spX1Y) / denominator
+        sumSQX1 = CalcSumOfSquares(X1)
+        sumSQX2 = CalcSumOfSquares(X2)
+
+        sumYX1 = CalcSumOfVar(Y, X1)
+        sumYX2 = CalcSumOfVar(Y, X2)
+        sumX1X2 = CalcSumOfVar(X1, X2)
+
+        sumx1_2 = sumSQX1 - (Math.Pow(sumX1, 2) / n)
+        sumx2_2 = sumSQX2 - (Math.Pow(sumX2, 2) / n)
+
+        sumx1y = sumYX1 - ((sumX1 * sumY) / n)
+        sumx2y = sumYX2 - ((sumX2 * sumY) / n)
+        Regression.sumx1x2 = sumX1X2 - ((sumX1 * sumX2) / n)
+
+        b1 = (sumx2_2 * sumx1y - Regression.sumx1x2 * sumx2y) / (sumx1_2 * sumx2_2 - Regression.sumx1x2 * Regression.sumx1x2)
+        b2 = (sumx1_2 * sumx2y - Regression.sumx1x2 * sumx1y) / (sumx1_2 * sumx2_2 - Regression.sumx1x2 * Regression.sumx1x2)
+
         a = avgY - b1 * avgX1 - b2 * avgX2
-        n = count
-        Return True
-    End Function
-
-    Public Function Predict(x1 As Double, x2 As Double) As Double
-        Return a + b1 * x1 + b2 * x2
-    End Function
+    End Sub
 
     Public Function CalcMean(sum As Double, N As Integer) As Double
         Dim avg As Double = 0

@@ -1,12 +1,12 @@
 ﻿' By Dylan Lauro, Jake Krumsiek, Jake Rosa-Chaves
 
 Public Class FormDylan
-    Private Sub FormDylan_Shown(sender As Object, e As EventArgs) Handles Me.Shown
-        If Not Seats.LoadSeats(FlightData.Dylan, grpSeats) Then Seats.WarnSeatsNotLoaded(Me)
+    Private Sub FormDylan_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Seats.LoadSeats(2, grpSeats)
     End Sub
 
     Private Sub btnCheckout_Click(sender As Object, e As EventArgs) Handles btnCheckout.Click
-        Seats.Checkout(Me, FlightData.Dylan, grpSeats)
+        Seats.Checkout(2, grpSeats)
     End Sub
 
     Private Sub btnBack_Click(sender As Object, e As EventArgs) Handles btnBack.Click

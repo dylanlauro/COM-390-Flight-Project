@@ -34,39 +34,39 @@ Partial Class FormConfirmSeats
         btnChangeSeats = New Button()
         btnPay = New Button()
         SuspendLayout()
-        '
+        ' 
         ' lblTitle
-        '
+        ' 
         lblTitle.AutoSize = True
         lblTitle.Font = New Font("Segoe UI", 14F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblTitle.Location = New Point(20, 16)
         lblTitle.Name = "lblTitle"
-        lblTitle.Size = New Size(191, 25)
+        lblTitle.Size = New Size(183, 25)
         lblTitle.TabIndex = 0
         lblTitle.Text = "Confirm Your Seats"
-        '
+        ' 
         ' lblFlight
-        '
+        ' 
         lblFlight.AutoSize = True
         lblFlight.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblFlight.Location = New Point(21, 50)
         lblFlight.Name = "lblFlight"
-        lblFlight.Size = New Size(45, 19)
+        lblFlight.Size = New Size(43, 19)
         lblFlight.TabIndex = 1
         lblFlight.Text = "Flight"
-        '
+        ' 
         ' lblInstructions
-        '
+        ' 
         lblInstructions.AutoSize = True
         lblInstructions.ForeColor = Color.DimGray
         lblInstructions.Location = New Point(21, 74)
         lblInstructions.Name = "lblInstructions"
-        lblInstructions.Size = New Size(320, 15)
+        lblInstructions.Size = New Size(273, 15)
         lblInstructions.TabIndex = 2
         lblInstructions.Text = "Check your seats below. Click Pay to reserve them."
-        '
+        ' 
         ' lvSeats
-        '
+        ' 
         lvSeats.Columns.AddRange(New ColumnHeader() {colSeat, colPosition, colPrice})
         lvSeats.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lvSeats.FullRowSelect = True
@@ -79,25 +79,25 @@ Partial Class FormConfirmSeats
         lvSeats.TabIndex = 3
         lvSeats.UseCompatibleStateImageBehavior = False
         lvSeats.View = View.Details
-        '
+        ' 
         ' colSeat
-        '
+        ' 
         colSeat.Text = "Seat"
         colSeat.Width = 100
-        '
+        ' 
         ' colPosition
-        '
+        ' 
         colPosition.Text = "Position"
         colPosition.Width = 160
-        '
+        ' 
         ' colPrice
-        '
+        ' 
         colPrice.Text = "Price"
         colPrice.TextAlign = HorizontalAlignment.Right
         colPrice.Width = 115
-        '
+        ' 
         ' lblSeatCount
-        '
+        ' 
         lblSeatCount.Font = New Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
         lblSeatCount.Location = New Point(20, 340)
         lblSeatCount.Name = "lblSeatCount"
@@ -105,9 +105,9 @@ Partial Class FormConfirmSeats
         lblSeatCount.TabIndex = 4
         lblSeatCount.Text = "0 seats"
         lblSeatCount.TextAlign = ContentAlignment.MiddleLeft
-        '
+        ' 
         ' lblTotal
-        '
+        ' 
         lblTotal.Font = New Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         lblTotal.Location = New Point(170, 340)
         lblTotal.Name = "lblTotal"
@@ -115,9 +115,9 @@ Partial Class FormConfirmSeats
         lblTotal.TabIndex = 5
         lblTotal.Text = "Total: $0.00"
         lblTotal.TextAlign = ContentAlignment.MiddleRight
-        '
+        ' 
         ' btnChangeSeats
-        '
+        ' 
         btnChangeSeats.DialogResult = DialogResult.Cancel
         btnChangeSeats.Location = New Point(20, 384)
         btnChangeSeats.Name = "btnChangeSeats"
@@ -125,9 +125,9 @@ Partial Class FormConfirmSeats
         btnChangeSeats.TabIndex = 7
         btnChangeSeats.Text = "Change Seats"
         btnChangeSeats.UseVisualStyleBackColor = True
-        '
+        ' 
         ' btnPay
-        '
+        ' 
         btnPay.BackColor = Color.MediumSeaGreen
         btnPay.FlatStyle = FlatStyle.Flat
         btnPay.Font = New Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
@@ -138,9 +138,9 @@ Partial Class FormConfirmSeats
         btnPay.TabIndex = 6
         btnPay.Text = "Pay"
         btnPay.UseVisualStyleBackColor = False
-        '
+        ' 
         ' FormConfirmSeats
-        '
+        ' 
         AcceptButton = btnPay
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
