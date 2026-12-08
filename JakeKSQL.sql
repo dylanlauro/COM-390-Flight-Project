@@ -88,25 +88,6 @@ INSERT INTO SEAT (SeatID, FlightID, SeatNumber, SeatPosition, SeatPrice, IsAvail
 (154, 1, '12D', 'Aisle', 631.00, 0),
 (155, 1, '12E', 'Middle', 631.00, 0),
 (156, 1, '12F', 'Window', 631.00, 0);
-GO
-
-CREATE PROCEDURE GetSeats
-    @FlightID int
-AS
-    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
-    FROM SEAT
-    WHERE FlightID = @FlightID
-    ORDER BY SeatID;
-GO
-
-CREATE PROCEDURE ReserveSeat
-    @FlightID int,
-    @SeatNumber varchar(10)
-AS
-    UPDATE SEAT
-    SET IsAvailable = 0
-    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
-GO
 
 CREATE TABLE JakeFlightRegressionData
 (
@@ -185,6 +166,32 @@ INSERT INTO JakeFlightRegressionData (X1, X2, Y) VALUES
 (2, 78, 727),
 (1, 86, 789),
 (0, 78, 820);
+
+CREATE TABLE RegressionCoefficients
+(
+    FlightID int,
+    A float,
+    B1 float,
+    B2 float
+);
+GO
+
+CREATE PROCEDURE GetSeats
+    @FlightID int
+AS
+    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
+    FROM SEAT
+    WHERE FlightID = @FlightID
+    ORDER BY SeatID;
+GO
+
+CREATE PROCEDURE ReserveSeat
+    @FlightID int,
+    @SeatNumber varchar(10)
+AS
+    UPDATE SEAT
+    SET IsAvailable = 0
+    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
 GO
 
 CREATE PROCEDURE GetJakeFlightRegressionData
@@ -201,15 +208,6 @@ CREATE PROCEDURE InsertJakeFlightRegressionData
 AS
     INSERT INTO JakeFlightRegressionData (X1, X2, Y)
     VALUES (@X1, @X2, @Y);
-GO
-
-CREATE TABLE RegressionCoefficients
-(
-    FlightID int,
-    A float,
-    B1 float,
-    B2 float
-);
 GO
 
 CREATE PROCEDURE SaveRegressionCoefficients
