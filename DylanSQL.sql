@@ -15,7 +15,6 @@ CREATE TABLE SEAT
     IsAvailable bit
 );
 
--- JetBlue B6 2029 Main seats, estimated for departure day (2026-11-15). Starts from JetBlue's live seat map on 2026-11-04 (23 open), then sold at the Oct 14 to Nov 4 pace, a bit faster as the fare rose, to 8 open middle seats. Price is the last Main fare the tracker saw, $449 on 2026-11-14.
 INSERT INTO SEAT (SeatID, FlightID, SeatNumber, SeatPosition, SeatPrice, IsAvailable) VALUES
 (1, 2, '14A', 'Window', 449.00, 0),
 (2, 2, '14B', 'Middle', 449.00, 0),
@@ -101,25 +100,6 @@ INSERT INTO SEAT (SeatID, FlightID, SeatNumber, SeatPosition, SeatPrice, IsAvail
 (82, 2, '27D', 'Aisle', 449.00, 0),
 (83, 2, '27E', 'Middle', 449.00, 0),
 (84, 2, '27F', 'Window', 449.00, 0);
-GO
-
-CREATE PROCEDURE GetSeats
-    @FlightID int
-AS
-    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
-    FROM SEAT
-    WHERE FlightID = @FlightID
-    ORDER BY SeatID;
-GO
-
-CREATE PROCEDURE ReserveSeat
-    @FlightID int,
-    @SeatNumber varchar(10)
-AS
-    UPDATE SEAT
-    SET IsAvailable = 0
-    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
-GO
 
 CREATE TABLE DylanFlightRegressionData
 (
@@ -203,10 +183,7 @@ INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
 (34, 50, 249),
 (33, 50, 249),
 (33, 50, 249),
-(32, 49, 249);
-
--- Oct 14 evening to Nov 14: prices are real tracker readings. JetBlue stopped publishing seat counts, so seats (X2) are estimated, going from the last tracked count (49 on Oct 14) through JetBlue's seat map on Nov 4 (23 open) down to 10 the day before the flight.
-INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
+(32, 49, 249),
 (32, 49, 204),
 (31, 48, 214),
 (31, 48, 214),
@@ -269,6 +246,32 @@ INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
 (2, 12, 449),
 (2, 12, 449),
 (1, 10, 449);
+
+CREATE TABLE RegressionCoefficients
+(
+    FlightID int,
+    A float,
+    B1 float,
+    B2 float
+);
+GO
+
+CREATE PROCEDURE GetSeats
+    @FlightID int
+AS
+    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
+    FROM SEAT
+    WHERE FlightID = @FlightID
+    ORDER BY SeatID;
+GO
+
+CREATE PROCEDURE ReserveSeat
+    @FlightID int,
+    @SeatNumber varchar(10)
+AS
+    UPDATE SEAT
+    SET IsAvailable = 0
+    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
 GO
 
 CREATE PROCEDURE GetDylanFlightRegressionData
@@ -285,15 +288,6 @@ CREATE PROCEDURE InsertDylanFlightRegressionData
 AS
     INSERT INTO DylanFlightRegressionData (X1, X2, Y)
     VALUES (@X1, @X2, @Y);
-GO
-
-CREATE TABLE RegressionCoefficients
-(
-    FlightID int,
-    A float,
-    B1 float,
-    B2 float
-);
 GO
 
 CREATE PROCEDURE SaveRegressionCoefficients
