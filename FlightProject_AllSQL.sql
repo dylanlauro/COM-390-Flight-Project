@@ -175,25 +175,6 @@ INSERT INTO SEAT (SeatID, FlightID, SeatNumber, SeatPosition, SeatPrice, IsAvail
 (82, 2, '27D', 'Aisle', 449.00, 0),
 (83, 2, '27E', 'Middle', 449.00, 0),
 (84, 2, '27F', 'Window', 449.00, 0);
-GO
-
-CREATE PROCEDURE GetSeats
-    @FlightID int
-AS
-    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
-    FROM SEAT
-    WHERE FlightID = @FlightID
-    ORDER BY SeatID;
-GO
-
-CREATE PROCEDURE ReserveSeat
-    @FlightID int,
-    @SeatNumber varchar(10)
-AS
-    UPDATE SEAT
-    SET IsAvailable = 0
-    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
-GO
 
 CREATE TABLE JakeFlightRegressionData
 (
@@ -272,23 +253,6 @@ INSERT INTO JakeFlightRegressionData (X1, X2, Y) VALUES
 (2, 78, 727),
 (1, 86, 789),
 (0, 78, 820);
-GO
-
-CREATE PROCEDURE GetJakeFlightRegressionData
-AS
-    SELECT X1, X2, Y
-    FROM JakeFlightRegressionData
-    ORDER BY ObservationID;
-GO
-
-CREATE PROCEDURE InsertJakeFlightRegressionData
-    @X1 float,
-    @X2 float,
-    @Y float
-AS
-    INSERT INTO JakeFlightRegressionData (X1, X2, Y)
-    VALUES (@X1, @X2, @Y);
-GO
 
 CREATE TABLE DylanFlightRegressionData
 (
@@ -438,6 +402,48 @@ INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
 (2, 12, 449),
 (2, 12, 449),
 (1, 10, 449);
+
+CREATE TABLE RegressionCoefficients
+(
+    FlightID int,
+    A float,
+    B1 float,
+    B2 float
+);
+GO
+
+CREATE PROCEDURE GetSeats
+    @FlightID int
+AS
+    SELECT SeatNumber, SeatPosition, SeatPrice, IsAvailable
+    FROM SEAT
+    WHERE FlightID = @FlightID
+    ORDER BY SeatID;
+GO
+
+CREATE PROCEDURE ReserveSeat
+    @FlightID int,
+    @SeatNumber varchar(10)
+AS
+    UPDATE SEAT
+    SET IsAvailable = 0
+    WHERE FlightID = @FlightID AND SeatNumber = @SeatNumber;
+GO
+
+CREATE PROCEDURE GetJakeFlightRegressionData
+AS
+    SELECT X1, X2, Y
+    FROM JakeFlightRegressionData
+    ORDER BY ObservationID;
+GO
+
+CREATE PROCEDURE InsertJakeFlightRegressionData
+    @X1 float,
+    @X2 float,
+    @Y float
+AS
+    INSERT INTO JakeFlightRegressionData (X1, X2, Y)
+    VALUES (@X1, @X2, @Y);
 GO
 
 CREATE PROCEDURE GetDylanFlightRegressionData
@@ -454,15 +460,6 @@ CREATE PROCEDURE InsertDylanFlightRegressionData
 AS
     INSERT INTO DylanFlightRegressionData (X1, X2, Y)
     VALUES (@X1, @X2, @Y);
-GO
-
-CREATE TABLE RegressionCoefficients
-(
-    FlightID int,
-    A float,
-    B1 float,
-    B2 float
-);
 GO
 
 CREATE PROCEDURE SaveRegressionCoefficients
