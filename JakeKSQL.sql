@@ -1,8 +1,6 @@
 -- By Jake Krumsiek
 
 CREATE DATABASE FlightDB;
-GO
-
 USE FlightDB;
 
 CREATE TABLE SEAT
@@ -174,7 +172,6 @@ CREATE TABLE RegressionCoefficients
     B1 float,
     B2 float
 );
-GO
 
 CREATE PROCEDURE GetSeats
     @FlightID int
