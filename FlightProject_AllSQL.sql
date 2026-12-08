@@ -4,7 +4,6 @@ CREATE DATABASE FlightDB;
 GO
 
 USE FlightDB;
-GO
 
 CREATE TABLE SEAT
 (
@@ -263,7 +262,16 @@ INSERT INTO JakeFlightRegressionData (X1, X2, Y) VALUES
 (12, 97, 626),
 (11, 96, 626),
 (10, 95, 631),
-(9, 91, 631);
+(9, 91, 631),
+(8, 92, 641),
+(7, 89, 651),
+(6, 89, 651),
+(5, 90, 674),
+(4, 81, 636),
+(3, 80, 679),
+(2, 78, 727),
+(1, 86, 789),
+(0, 78, 820);
 GO
 
 CREATE PROCEDURE GetJakeFlightRegressionData
@@ -365,6 +373,71 @@ INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
 (33, 50, 249),
 (33, 50, 249),
 (32, 49, 249);
+
+-- Oct 14 evening to Nov 14: prices are real tracker readings. JetBlue stopped publishing seat counts, so seats (X2) are estimated, going from the last tracked count (49 on Oct 14) through JetBlue's seat map on Nov 4 (23 open) down to 10 the day before the flight.
+INSERT INTO DylanFlightRegressionData (X1, X2, Y) VALUES
+(32, 49, 204),
+(31, 48, 214),
+(31, 48, 214),
+(30, 47, 214),
+(30, 47, 214),
+(29, 46, 214),
+(29, 46, 239),
+(28, 44, 214),
+(28, 44, 214),
+(27, 43, 214),
+(27, 43, 214),
+(26, 42, 214),
+(26, 42, 214),
+(25, 41, 214),
+(25, 41, 224),
+(24, 39, 224),
+(24, 39, 224),
+(23, 38, 224),
+(23, 38, 224),
+(22, 37, 224),
+(22, 37, 224),
+(21, 36, 224),
+(21, 36, 224),
+(20, 34, 249),
+(20, 34, 249),
+(19, 33, 249),
+(19, 33, 249),
+(18, 32, 249),
+(18, 32, 249),
+(17, 31, 249),
+(17, 31, 249),
+(16, 29, 249),
+(16, 29, 249),
+(15, 28, 249),
+(15, 28, 249),
+(14, 27, 249),
+(14, 27, 249),
+(13, 26, 289),
+(13, 26, 289),
+(12, 24, 289),
+(12, 24, 289),
+(11, 23, 289),
+(11, 23, 294),
+(10, 22, 294),
+(10, 22, 334),
+(9, 21, 294),
+(9, 21, 334),
+(8, 19, 294),
+(8, 19, 334),
+(7, 18, 294),
+(7, 18, 334),
+(6, 17, 394),
+(6, 17, 394),
+(5, 16, 394),
+(5, 16, 394),
+(4, 14, 384),
+(4, 14, 384),
+(3, 13, 384),
+(3, 13, 384),
+(2, 12, 449),
+(2, 12, 449),
+(1, 10, 449);
 GO
 
 CREATE PROCEDURE GetDylanFlightRegressionData
@@ -403,4 +476,3 @@ AS
 
     INSERT INTO RegressionCoefficients (FlightID, A, B1, B2)
     VALUES (@FlightID, @A, @B1, @B2);
-GO
